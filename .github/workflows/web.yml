@@ -1,11 +1,13 @@
 name: Lista AAA - web diaria
 
 # Proceso APARTE del informe mensual: no envía correos ni usa secretos.
-# De lunes a viernes a las 6:30 UTC (7:30 en invierno / 8:30 en verano, hora de Madrid),
-# con los VL publicados hasta el día anterior.
+# De lunes a viernes, dos veces al día (hora de Madrid en invierno / verano):
+#   6:30 UTC  (7:30 / 8:30)   con los VL publicados hasta el día anterior;
+#   15:30 UTC (16:30 / 17:30) respaldo si la de la mañana no se ejecutó, y recoge los VL publicados durante el día.
 on:
   schedule:
     - cron: "30 6 * * 1-5"
+    - cron: "30 15 * * 1-5"
   workflow_dispatch:
 
 permissions:
