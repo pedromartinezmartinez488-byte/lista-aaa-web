@@ -169,24 +169,34 @@ def _convertir(tipo, modo, x, d, fx_on, hf):
 def indice_benchmark(spec, raw, fx_on, hf):
     """Serie diaria del benchmark en la divisa de la clase del fondo (dict fecha -> valor)."""
     modo = spec["modo"]; base_usd = modo in ("usd", "usd2eur")
-    comps = []
-    for w, k in spec["comp"]:
-        tipo, s = raw[k]["tipo"], raw[k]["s"]
-        conv = {}
-        for d, x in s.items():
-            v = _convertir(tipo, "usd" if base_usd else modo, x, d, fx_on, hf)
-            if v is not None:
-                conv[d] = v
-        if spec.get("spread"):
-            d0 = min(conv)
-            conv = {d: v * (1 + spec["spread"]) ** ((d - d0).days / 365) for d, v in conv.items()}
-        comps.append((w, conv))
-    fechas = sorted(set.intersection(*[set(c) for _, c in comps]))
+
+    def preparar(comp):
+        comps = []
+        for w, k in comp:
+            tipo, s = raw[k]["tipo"], raw[k]["s"]
+            conv = {}
+            for d, x in s.items():
+                v = _convertir(tipo, "usd" if base_usd else modo, x, d, fx_on, hf)
+                if v is not None:
+                    conv[d] = v
+            if spec.get("spread"):
+                d0 = min(conv)
+                conv = {d: v * (1 + spec["spread"]) ** ((d - d0).days / 365) for d, v in conv.items()}
+            comps.append((w, conv))
+        return comps
+
+    comps = preparar(spec["comp"])
+    # "antes": benchmark anterior vigente hasta una fecha (cambio de índice oficial).
+    antes = spec.get("antes"); hasta = None; comps_ant = []
+    if antes:
+        hasta = dt.date.fromisoformat(antes["hasta"]); comps_ant = preparar(antes["comp"])
+    fechas = sorted(set.intersection(*[set(c) for _, c in comps + comps_ant]))
     if len(fechas) < 2:
         return {}
     out = {fechas[0]: 100.0}; v = 100.0
     for a, b in zip(fechas, fechas[1:]):
-        v *= 1 + sum(w * (c[b] / c[a] - 1) for w, c in comps)
+        cs = comps_ant if (hasta and b <= hasta) else comps
+        v *= 1 + sum(w * (c[b] / c[a] - 1) for w, c in cs)
         out[b] = v
     if modo == "usd2eur":
         out = {d: x / fx_on(d) for d, x in out.items() if fx_on(d)}
