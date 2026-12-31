@@ -21,3 +21,6 @@ Datos con fines informativos; no constituyen recomendación de inversión.
 - **Herramientas para reuniones** (`web/extras.py`): pestañas *Cartera* (varios fondos con pesos, rebalanceo, correlaciones)
   y *Simulador* (importe inicial y aportaciones mensuales frente al benchmark), botón *Imprimir / guardar PDF*
   en la ficha, la cartera y el simulador, y *Modo presentación* (pantalla completa y letra grande).
+- **Detalles visuales** (`web/extras.py`, `VISUAL_CSS`): gráficos animados, cifras que cuentan al abrir la ficha,
+  buscador en la barra de pestañas y diferencias frente al benchmark en verde o gris. La paleta y la tipografía
+  están al principio de `VISUAL_CSS` para adaptarlas a la guía de estilo del banco.
