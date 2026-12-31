@@ -277,8 +277,75 @@ def datos_benchmark(d):
         b0 = next((v for v in vb if v), None)
         e["vf"] = [round(s[x] / s[pts[0]] * 100, 2) for x in pts]
         e["vb"] = [None if v is None else round(v / b0 * 100, 2) for v in vb]
+        # años naturales: fondo frente a benchmark (el año en curso, hasta el último VL)
+        an = []
+        for y in range(fin.year - 5, fin.year + 1):
+            d0 = _asof(ff, ff, dt.date(y - 1, 12, 31), 10)
+            d1 = fin if y == fin.year else _asof(ff, ff, dt.date(y, 12, 31), 10)
+            if not d0 or not d1 or d1 <= d0:
+                continue
+            a = s[d1] / s[d0] - 1
+            b0_, b1_ = _asof(bf, bv, d0), _asof(bf, bv, d1)
+            bb = b1_ / b0_ - 1 if b0_ and b1_ and bf[0] <= d0 + dt.timedelta(days=3) else None
+            an.append([y, round(a, 6), None if bb is None else round(bb, 6)])
+        e["an"] = an
         res[i] = e
+    # métricas de riesgo con datos diarios, para todos los fondos
+    try:
+        d["riesgo"] = {f["isin"]: riesgo_fondo(fondos.get(f["isin"]) or {},
+                                               raw["TBILL"]["s"] if f.get("div") == "USD" else raw["ESTR"]["s"])
+                       for f in d["funds"]}
+    except Exception as ex:
+        import traceback; traceback.print_exc()
+        avisos.append(f"Métricas de riesgo: no se han podido calcular ({type(ex).__name__}: {ex}).")
     return res
+
+
+def riesgo_fondo(s, rfs):
+    """Volatilidad y Sharpe a 3 años (semanal), máxima caída a 5 años (diaria) y caída actual desde máximos."""
+    if len(s) < 60:
+        return {}
+    ff, fv = _serie_ord(s); fin = ff[-1]; out = {"fin": fin.isoformat()}
+    # semanal: último dato de cada semana
+    ini3 = meses_atras(fin, 36); sem = {}
+    for x in ff:
+        if x >= ini3 - dt.timedelta(days=7):
+            sem[x.isocalendar()[:2]] = x
+    pts = sorted(sem.values())
+    rets = [s[b] / s[a] - 1 for a, b in zip(pts, pts[1:])]
+    d0 = _asof(ff, ff, ini3, 10)
+    if len(rets) >= 130 and d0:
+        m = sum(rets) / len(rets)
+        vol = (sum((r - m) ** 2 for r in rets) / (len(rets) - 1)) ** 0.5 * 52 ** 0.5
+        anios = (fin - d0).days / 365.25
+        r3 = (s[fin] / s[d0]) ** (1 / anios) - 1
+        out["vol3"] = round(vol, 5); out["r3"] = round(r3, 5)
+        rf_f, rf_v = _serie_ord(rfs) if rfs else ([], [])
+        a, b = (_asof(rf_f, rf_v, d0), _asof(rf_f, rf_v, fin)) if rf_f else (None, None)
+        if a and b and vol > 0:
+            rf3 = (b / a) ** (1 / anios) - 1
+            out["rf3"] = round(rf3, 5); out["sharpe3"] = round((r3 - rf3) / vol, 3)
+    # máxima caída: últimos 5 años (o desde el inicio de la serie)
+    ini5 = meses_atras(fin, 60)
+    xs = [x for x in ff if x >= ini5]
+    out["dd_desde"] = xs[0].isoformat()
+    pico_v, pico_d = s[xs[0]], xs[0]; mejor = (0.0, None, None)
+    for x in xs:
+        v = s[x]
+        if v > pico_v:
+            pico_v, pico_d = v, x
+        dd = v / pico_v - 1
+        if dd < mejor[0]:
+            mejor = (dd, pico_d, x)
+    if mejor[1]:
+        dd, p, t = mejor
+        rec = next((x for x in xs if x > t and s[x] >= s[p]), None)
+        out.update({"dd": round(dd, 5), "dd_pico": p.isoformat(), "dd_valle": t.isoformat(),
+                    "dd_rec": rec.isoformat() if rec else None,
+                    "dd_dias": (rec - p).days if rec else None})
+    maximo = max(s[x] for x in xs)
+    out["dd_actual"] = round(s[fin] / maximo - 1, 5)
+    return out
 
 
 BENCH_HTML = """<section id="benchmark" class="panel">
@@ -322,6 +389,103 @@ renderBT();renderB(byIsin[store.get("bench","")]||F[0]);
 """
 
 
+CAMPOS_FICHA = ["sri", "plazo_anos", "costes_corrientes", "costes_operacion", "costes_entrada", "costes_salida",
+                "com_rendimiento", "com_gestion", "com_exito", "com_deposito", "com_suscripcion", "com_reembolso",
+                "gastos_corrientes", "sfdr", "gestora", "gestora_finect", "alta", "patrimonio_meur", "patrimonio_fecha", "minima",
+                "minima_div", "cnmv_registro", "cnmv_tipo", "cnmv_fecha", "traspasable", "kid_leido", "finect_url"]
+
+
+def datos_fichas(d):
+    """Datos fundamentales (fichas.json) de los fondos de la web, solo con los campos que se muestran."""
+    p = os.path.join(S, "fichas.json")
+    if not os.path.exists(p):
+        avisos.append("Datos fundamentales: falta scripts/fichas.json; la ficha se muestra sin ellos."); return None
+    fj = json.load(open(p, encoding="utf8")); out = {}
+    for f in d["funds"]:
+        x = fj.get(f["isin"])
+        if not x:
+            continue
+        e = {k: x[k] for k in CAMPOS_FICHA if x.get(k) not in (None, "")}
+        e["docs"] = [[n, x["docs"][n].get("fecha"), x["docs"][n]["url"]]
+                     for n in ("KID", "Folleto", "Ficha mensual", "Informe anual", "Informe semestral") if n in (x.get("docs") or {})]
+        out[f["isin"]] = e
+    out["_rev"] = fj.get("_actualizado")
+    return out
+
+
+FICHA_CSS = """<style>
+.sri{display:inline-flex;gap:3px;vertical-align:middle}.sri i{width:22px;height:22px;border-radius:4px;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:11px;color:#8a948f;background:#EEF1EF;border:1px solid var(--line)}
+.sri i.on{color:#fff;font-weight:bold;border-color:transparent;transform:scale(1.12);box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.sri-b{display:inline-block;min-width:22px;padding:1px 6px;border-radius:4px;color:#fff;font-weight:bold;font-size:11px;text-align:center}
+.docs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.docs a{display:inline-flex;flex-direction:column;padding:8px 12px;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--dark);background:#FAFCFB;min-width:120px;transition:background .15s,border-color .15s}
+.docs a:hover{background:#EEF4F0;border-color:var(--mid)}.docs a b{font-size:12px}.docs a span{font-size:10px;color:var(--mut)}
+.kv td{white-space:normal}.kv td:first-child{width:46%}
+</style>"""
+
+FICHA_JS = r"""<script>
+(function(){const FI=D.fichas||{},RI=D.riesgo||{},B=D.bench||{};
+const SRIC=["#2E7D32","#558B2F","#9E9D24","#F9A825","#EF6C00","#D84315","#B71C1C"];
+const pc=v=>v==null?"–":N2(v)+" %",fdn=s=>s?fd(s):"–",miles=v=>String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g,".");
+window.sriB=v=>v?`<span class="sri-b" style="background:${SRIC[v-1]}" title="Indicador de riesgo del KID: ${v} de 7">${v}</span>`:'<span class="small">–</span>';
+for(const f of F){const x=FI[f.isin]||{};f.sri=x.sri??null;f.oc=x.costes_corrientes??x.gastos_corrientes??null}
+function meses(d){return d==null?null:Math.round(d/30.44)}
+function fundamentales(f){const x=FI[f.isin];if(!x)return"";
+ const sri=x.sri?`<div class="sri">${[1,2,3,4,5,6,7].map(n=>`<i class="${n==x.sri?"on":""}" style="${n==x.sri?"background:"+SRIC[n-1]:""}">${n}</i>`).join("")}</div>`:'<span class="small">No se puede leer del KID: consúltelo en los documentos.</span>';
+ const oc=x.costes_corrientes??x.gastos_corrientes;
+ const rows=[["Gastos corrientes anuales",oc!=null?pc(oc)+(x.costes_corrientes!=null?' <span class="small">(KID)</span>':""):"–"],
+  ["Costes de operación anuales",pc(x.costes_operacion)],["Comisión de gestión",pc(x.com_gestion)],
+  ["Comisión de éxito",x.com_exito==null?"–":x.com_exito>0?N2(x.com_exito,0)+" % <span class=\"small\">del exceso de rentabilidad sobre su referencia</span>":"No tiene"],
+  ["Comisión de suscripción (máxima)",pc(x.com_suscripcion??x.costes_entrada)],["Comisión de reembolso (máxima)",pc(x.com_reembolso??x.costes_salida)],
+  ["Comisión de depósito",pc(x.com_deposito)],
+  x.sfdr?["Clasificación SFDR",`Artículo ${x.sfdr} <span class="small">${x.sfdr==9?"(objetivo de inversión sostenible)":"(promueve características medioambientales o sociales)"}</span>`]:null,
+  ["Gestora",esc(x.gestora||x.gestora_finect||"–")],["Fecha de constitución",fdn(x.alta)],
+  ["Patrimonio del fondo",x.patrimonio_meur!=null?miles(x.patrimonio_meur)+" M€ <span class=\"small\">("+fdn(x.patrimonio_fecha)+")</span>":"–"],
+  ["Aportación mínima",x.minima!=null?(x.minima?miles(x.minima)+" "+esc(x.minima_div||""):"Sin mínimo"):"–"],
+  x.cnmv_registro?["Registro CNMV",esc((x.cnmv_tipo||"")+" nº "+x.cnmv_registro)+(x.cnmv_fecha?` <span class="small">(${fd(x.cnmv_fecha)})</span>`:"")]:null,
+  x.traspasable!=null?["Traspasable sin impacto fiscal",x.traspasable?"Sí <span class=\"small\">(personas físicas residentes en España)</span>":"No"]:null].filter(Boolean);
+ const docs=(x.docs||[]).map(([n,dd,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer"><b>${esc(n)}</b><span>${dd?fd(dd):"PDF"}</span></a>`).join("")+
+  (x.finect_url?`<a href="${esc(x.finect_url)}" target="_blank" rel="noopener noreferrer"><b>Todos los documentos</b><span>Página del fondo en Finect</span></a>`:"");
+ return `<div class="grid2"><div class="card"><b>Datos fundamentales</b>
+ <div style="margin:10px 0 6px;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="small">Indicador de riesgo (KID)</span>${sri}${x.plazo_anos?`<span class="small">Plazo recomendado: ${x.plazo_anos} año${x.plazo_anos>1?"s":""}</span>`:""}</div>
+ <table class="cmp kv"><tbody>${rows.map(([a,b])=>`<tr><td>${a}</td><td>${b}</td></tr>`).join("")}</tbody></table></div>
+ <div class="card"><b>Documentos del fondo</b><div class="docs">${docs||'<span class="small">No disponibles.</span>'}</div>
+ <p class="small" style="margin-top:10px">Documentos oficiales de la gestora (PDF). Fecha del documento bajo cada enlace.${FI._rev?" Datos fundamentales revisados el "+fd(FI._rev)+".":""}</p></div></div>`}
+function riesgo(f){const r=RI[f.isin]||{},e=B[f.isin]||{};if(!r.fin&&!(e.an&&e.an.length))return"";
+ const rec=r.dd==null?"–":r.dd_rec?`Recuperada en ${meses(r.dd_dias)} meses (${fd(r.dd_rec)})`:"Aún no recuperada";
+ const neg=v=>v!=null&&v<0?' class="neg"':"";
+ let h=`<div class="grid2"><div class="card"><b>Riesgo con datos diarios</b><table class="cmp kv" style="margin-top:6px"><tbody>
+ <tr><td>Volatilidad 3 años (anualizada)</td><td>${P(r.vol3)||"–"}</td></tr>
+ <tr><td>Ratio de Sharpe 3 años</td><td>${r.sharpe3==null?"–":N2(r.sharpe3)} ${r.rf3!=null?`<span class="small">(activo sin riesgo ${P(r.rf3)} anual, ${f.div=="USD"?"letras del Tesoro EE. UU.":"€STR"})</span>`:""}</td></tr>
+ <tr><td>Máxima caída${r.dd_desde?" desde "+fd(r.dd_desde):""}</td><td${neg(r.dd)}>${P(r.dd)||"–"} ${r.dd_pico?`<span class="small">(${fd(r.dd_pico)} → ${fd(r.dd_valle)})</span>`:""}</td></tr>
+ <tr><td>Recuperación de esa caída</td><td>${rec}</td></tr>
+ <tr><td>Distancia a su máximo del periodo</td><td${neg(r.dd_actual)}>${r.dd_actual==null?"–":r.dd_actual>-0.0005?"En máximos":P(r.dd_actual)}</td></tr></tbody></table>
+ <p class="small">Volatilidad y Sharpe con rentabilidades semanales de los últimos 3 años; caídas con el valor liquidativo diario de los últimos 5 años.</p></div>`;
+ if(e.an&&e.an.length){h+=`<div class="card"><b>Años naturales frente al benchmark</b><table class="cmp" style="margin-top:6px"><thead><tr><th class="l">Año</th><th>Fondo</th><th>Benchmark</th><th>Diferencia</th></tr></thead><tbody>`+
+  e.an.slice().reverse().map(([y,a,b])=>{const x=b==null?null:a-b;return`<tr><td>${y}${e.fin&&y==+e.fin.slice(0,4)?' <span class="small">(hasta '+fd(e.fin)+')</span>':""}</td><td${neg(a)}>${P(a)}</td><td${neg(b)}>${b==null?"–":P(b)}</td><td${x==null?"":x>=0?' class="best"':' class="neg"'}>${x==null?"–":(x>=0?"+":"")+N2(x*100)+" pp"}</td></tr>`}).join("")+
+  `</tbody></table><p class="small">Benchmark: ${esc(e.of||"")}. Detalle en la pestaña Benchmark.</p></div>`}
+ else if(e.sin)h+=`<div class="card"><b>Años naturales frente al benchmark</b><p class="small">${esc(e.sin)}</p></div>`;
+ return h+"</div>"}
+const _open=openFicha;
+openFicha=function(f){_open(f);if(!f)return;const k=document.querySelector("#fbody .kpis");
+ if(k)k.insertAdjacentHTML("afterend",fundamentales(f));$("#fbody").insertAdjacentHTML("beforeend",riesgo(f))};
+const i=COLS.findIndex(c=>c[0]=="vol");COLS.splice(i+1,0,["sri","Riesgo"],["oc","Gastos corr."]);
+renderTable();const cur=byIsin[store.get("ficha","")]||F[0];openFicha(cur);
+})();
+</script>"""
+
+
+def anadir_fichas(html):
+    """Columnas Riesgo y Gastos en la tabla y bloques nuevos en la ficha."""
+    a = 'if(k=="vl")return`<td>${N2(v)}</td>`;'
+    if a not in html or "</body>" not in html or "</head>" not in html:
+        avisos.append("Datos fundamentales: no encuentro dónde añadirlos; la ficha se publica sin ellos."); return html
+    html = html.replace(a, 'if(k=="sri")return`<td style="text-align:center">${sriB(v)}</td>`;'
+                           'if(k=="oc")return`<td>${v==null?"–":N2(v)+" %"}</td>`;' + a, 1)
+    html = html.replace("</head>", FICHA_CSS + "</head>", 1)
+    i = html.rindex("</body>")
+    return html[:i] + FICHA_JS + html[i:]
+
+
 def anadir_pestana_benchmark(html):
     a = '<button data-p="ranking">Ranking</button>'
     b = '<section id="ranking" class="panel">'
@@ -359,6 +523,7 @@ def main():
         paso("Descarga FT (clases hermanas), BCE y quefondos", ["fetch_extra.py"], fatal=False, timeout=1200)
         paso("Descarga VL de FT", ["fetch_precise.py"], fatal=False, timeout=1200)
         paso("Descarga series de benchmarks (FT)", ["fetch_benchmarks.py"], fatal=False, timeout=900)
+        paso("Datos fundamentales y documentos (semanal)", ["fetch_fichas.py"], fatal=False, timeout=1800)
     full = os.path.join(TMP, "Completo.xlsx")
     paso("Excel completo (mismo cálculo que el informe)", ["build.py", full])
     recalcular(full)
@@ -386,6 +551,16 @@ def main():
         d["bench"] = bench; d["bcal"] = [list(t) for t in cal]
         print(f"Benchmark: {sum(1 for e in bench.values() if 'rf' in e)} fondos con comparación, "
               f"{sum(1 for e in bench.values() if 'sin' in e)} sin serie o sin índice")
+    try:
+        fichas = datos_fichas(d)
+        if fichas:
+            d["fichas"] = fichas
+            print(f"Datos fundamentales: {sum(1 for k, v in fichas.items() if not k.startswith('_') and v.get('sri'))} con SRI, "
+                  f"{sum(1 for k, v in fichas.items() if not k.startswith('_') and v.get('docs'))} con documentos")
+    except Exception as e:
+        import traceback; traceback.print_exc()
+        avisos.append(f"Datos fundamentales: no se han podido cargar ({type(e).__name__}: {e}).")
+    print(f"Métricas de riesgo: {sum(1 for v in d.get('riesgo', {}).values() if v.get('vol3'))} fondos con volatilidad a 3 años")
     html =pre + "const D=" + json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";\n" + post
     fechas = sorted(f["fecha"] for f in d.get("funds", []) if f.get("fecha"))
     fecha_datos = fechas[-1] if fechas else None
@@ -393,6 +568,7 @@ def main():
     html = adaptar_a_web(html, fecha_datos)
     if bench:
         html = anadir_pestana_benchmark(html)
+    html = anadir_fichas(html)
     open(os.path.join(SITE, "index.html"), "w", encoding="utf8").write(html)
     open(os.path.join(SITE, ".nojekyll"), "w").close()
     open(os.path.join(SITE, "robots.txt"), "w").write("User-agent: *\nDisallow: /\n")
