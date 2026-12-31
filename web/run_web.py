@@ -289,6 +289,13 @@ def datos_benchmark(d):
             bb = b1_ / b0_ - 1 if b0_ and b1_ and bf[0] <= d0 + dt.timedelta(days=3) else None
             an.append([y, round(a, 6), None if bb is None else round(bb, 6)])
         e["an"] = an
+        # benchmark a cada cierre de mes de la web (y al último VL), para el simulador
+        bm = []
+        for lab_ in d.get("months", []):
+            fm = fin_de_mes(lab_)
+            v = _asof(bf, bv, fm, 10) if fm and fm >= bf[0] else None
+            bm.append(None if v is None else round(v, 4))
+        e["bm"] = bm; e["bfin"] = round(_asof(bf, bv, fin, 10) or 0, 4) or None
         res[i] = e
     # métricas de riesgo con datos diarios, para todos los fondos
     try:
@@ -299,6 +306,19 @@ def datos_benchmark(d):
         import traceback; traceback.print_exc()
         avisos.append(f"Métricas de riesgo: no se han podido calcular ({type(ex).__name__}: {ex}).")
     return res
+
+
+MESES_ES = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6, "jul": 7, "ago": 8, "sep": 9, "oct": 10, "nov": 11, "dic": 12}
+
+
+def fin_de_mes(lab_):
+    """'dic-20' -> 2020-12-31."""
+    import calendar
+    try:
+        m, y = lab_.split("-"); m = MESES_ES[m.lower()[:3]]; y = 2000 + int(y)
+        return dt.date(y, m, calendar.monthrange(y, m)[1])
+    except Exception:
+        return None
 
 
 def riesgo_fondo(s, rfs):
@@ -569,6 +589,8 @@ def main():
     if bench:
         html = anadir_pestana_benchmark(html)
     html = anadir_fichas(html)
+    from extras import anadir_extras
+    html = anadir_extras(html, avisos)
     open(os.path.join(SITE, "index.html"), "w", encoding="utf8").write(html)
     open(os.path.join(SITE, ".nojekyll"), "w").close()
     open(os.path.join(SITE, "robots.txt"), "w").write("User-agent: *\nDisallow: /\n")
