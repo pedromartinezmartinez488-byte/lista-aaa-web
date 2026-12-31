@@ -12,5 +12,9 @@ automáticamente de lunes a viernes.
 - Pestaña **Benchmark** (solo en la web): `scripts/benchmarks.json` recoge el índice de referencia
   oficial de cada fondo (folleto/KID/ficha de la gestora) y el ETF o fondo índice que lo replica;
   `scripts/fetch_benchmarks.py` descarga esas series de FT a `scripts/bench.json`.
+- **Datos fundamentales** en la ficha y columnas *Riesgo* y *Gastos corr.* en la tabla: `scripts/fetch_fichas.py` (una vez por semana)
+  recoge de quefondos (gestora, comisiones, patrimonio, registro CNMV) y Finect (enlaces a KID, folleto, ficha e informes),
+  y lee el propio KID para el indicador de riesgo SRI, los costes y el artículo SFDR. Se guarda en `scripts/fichas.json`.
+  Si un dato no se puede leer del KID se deja en blanco (no se toma de agregadores). Volatilidad, Sharpe y caídas se calculan con el VL diario.
 
 Datos con fines informativos; no constituyen recomendación de inversión.
