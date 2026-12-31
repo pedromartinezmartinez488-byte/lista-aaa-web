@@ -18,3 +18,6 @@ automáticamente de lunes a viernes.
   Si un dato no se puede leer del KID se deja en blanco (no se toma de agregadores). Volatilidad, Sharpe y caídas se calculan con el VL diario.
 
 Datos con fines informativos; no constituyen recomendación de inversión.
+- **Herramientas para reuniones** (`web/extras.py`): pestañas *Cartera* (varios fondos con pesos, rebalanceo, correlaciones)
+  y *Simulador* (importe inicial y aportaciones mensuales frente al benchmark), botón *Imprimir / guardar PDF*
+  en la ficha, la cartera y el simulador, y *Modo presentación* (pantalla completa y letra grande).
