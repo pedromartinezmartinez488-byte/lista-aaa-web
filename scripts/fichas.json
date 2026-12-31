@@ -1,0 +1,4666 @@
+{
+ "FR0010288316": {
+  "alta": "1998-03-09",
+  "categoria_vdos": "MONETARIO EURO MONETARIOS",
+  "cnmv_fecha": "2006-09-28",
+  "cnmv_nombre": "GROUPAMA ENTREPRISES",
+  "cnmv_registro": "455",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.0,
+  "com_reembolso": 0.5,
+  "com_reembolso_max": true,
+  "com_suscripcion": 0.5,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 0.32,
+  "costes_entrada": 0.5,
+  "costes_operacion": 0.01,
+  "costes_salida": 0.5,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR06HPA&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2025-07-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR06HPA&documenttype=1&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-03-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR06HPA&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-16",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR06HPA&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/FR0010288316-Groupama_entreprises_n",
+  "gastos_corrientes": 0.32,
+  "gestora": "GROUPAMA ASSET MANAGEMENT",
+  "gestora_finect": "Groupama Asset Management",
+  "grupo": "ORANGE BANK",
+  "kid_leido": "2026-04-16",
+  "minima": 500.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 2481.9,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 1,
+  "sri_finect": 1,
+  "traspasable": true
+ },
+ "FR0010830885": {
+  "alta": "2010-01-21",
+  "categoria_vdos": "MONETARIO EURO PLUS MONETARIOS",
+  "cnmv_fecha": "2012-12-14",
+  "cnmv_nombre": "AMUNDI ENHANCED ULTRA SHORT TERM BOND SELECT",
+  "cnmv_registro": "1145",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 15.0,
+  "com_exito_finect": 15.0,
+  "com_gestion": 0.53,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 15.0,
+  "com_suscripcion": 0.0,
+  "costes_corrientes": 0.46,
+  "costes_operacion": 0.06,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000J3Q2&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-10-26",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000J3PZ&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-05-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000J3PZ&documenttype=4&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2025-10-17",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000J3PZ&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/FR0010830885-Amundi_enhanced_ult_sht_trm_bd_sri_e",
+  "gastos_corrientes": 0.46,
+  "gestora": "AMUNDI ASSET MANAGEMENT",
+  "gestora_finect": "Amundi Asset Management",
+  "grupo": "CREDIT AGRICOLE",
+  "kid_leido": "2025-10-17",
+  "patrimonio_fecha": "2026-12-28",
+  "patrimonio_meur": 1079.1,
+  "plazo_anos": 1,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 2,
+  "sri_finect": 2,
+  "traspasable": true
+ },
+ "FR0011365212": {
+  "alta": "2011-10-03",
+  "categoria_vdos": "MONETARIO EURO MONETARIOS",
+  "cnmv_fecha": "2015-03-13",
+  "cnmv_nombre": "AMUNDI ULTRA SHORT TERM BOND RESPONSIBLE",
+  "cnmv_registro": "1343",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 20.0,
+  "com_exito_finect": 20.0,
+  "com_gestion": 0.43,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 20.0,
+  "com_suscripcion": 0.0,
+  "costes_corrientes": 0.36,
+  "costes_operacion": 0.11,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000P8QN&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-12-21",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000P8QN&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000P8QN&documenttype=4&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-05-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000P8QN&documenttype=5&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-06-09",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000P8QN&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/FR0011365212-Amundi_ultra_short_term_bond_sri_e_c",
+  "gastos_corrientes": 0.36,
+  "gestora": "AMUNDI ASSET MANAGEMENT",
+  "gestora_finect": "Amundi Asset Management",
+  "grupo": "CREDIT AGRICOLE",
+  "kid_leido": "2026-06-09",
+  "patrimonio_fecha": "2026-12-28",
+  "patrimonio_meur": 575.1,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 1,
+  "sri_finect": 1,
+  "traspasable": true
+ },
+ "FR0013314234": {
+  "com_exito_finect": null,
+  "costes_entrada": 0.5,
+  "costes_salida": 4.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000YE2G&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2025-10-15",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011TIF&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-03-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011TIF&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-16",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000011TIF&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/FR0013314234-Groupama_tresorerie_n",
+  "gastos_corrientes": 0.33,
+  "gestora_finect": "Groupama Asset Management",
+  "kid_leido": "2026-04-16",
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri_finect": 1,
+  "traspasable": false
+ },
+ "FR001400K2B5": {
+  "com_exito_finect": null,
+  "com_rendimiento": 0.0,
+  "costes_corrientes": 1.2,
+  "costes_operacion": 0.15,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001IVPP&documenttype=52&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-06-08",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001IVPK&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001IVPK&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001IVPK&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-03-04",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001IVPK&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/FR001400K2B5-Tikehau_2029_r_acc_eur",
+  "gastos_corrientes": 1.2,
+  "gestora_finect": "Tikehau Investment Management",
+  "kid_leido": "2026-03-04",
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 2,
+  "sri_finect": 2,
+  "traspasable": false
+ },
+ "IE00008TZ2E8": {
+  "alta": "2023-10-11",
+  "categoria_vdos": "RFI GLOBAL RENTA FIJA",
+  "cnmv_fecha": "2002-09-09",
+  "cnmv_nombre": "MAN FUNDS PLC",
+  "cnmv_registro": "296",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.04,
+  "com_exito": 0.0,
+  "com_exito_finect": 0.0,
+  "com_gestion": 1.35,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 0.0,
+  "costes_corrientes": 1.56,
+  "costes_operacion": 0.48,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001T9L5&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-09-16",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001E59X&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001E59X&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001E59X&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-11-06",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00001E59X&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/IE00008TZ2E8-Man_glg_dynamic_income_d_h_eur_cap",
+  "gastos_corrientes": 1.56,
+  "gestora": "MAN ASSET MANAGEMENT",
+  "gestora_finect": "Man Asset Management (Ireland) Limited",
+  "grupo": "MAN GROUP",
+  "kid_leido": "2026-11-06",
+  "minima": 1000.0,
+  "minima_div": "EUR",
+  "revisado": "2026-12-31",
+  "sri": 3,
+  "sri_finect": 3,
+  "traspasable": true
+ },
+ "IE000MI53C66": {
+  "alta": "2023-05-12",
+  "categoria_vdos": "RFI GLOBAL RENTA FIJA",
+  "cnmv_fecha": "2002-09-09",
+  "cnmv_nombre": "MAN FUNDS PLC",
+  "cnmv_registro": "296",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.04,
+  "com_exito": 0.0,
+  "com_exito_finect": 0.0,
+  "com_gestion": 1.24,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 0.0,
+  "costes_corrientes": 1.45,
+  "costes_operacion": 0.47,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00002KH94&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-09-16",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001FEQO&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001FEQO&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001FEQO&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-14",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00001FEQO&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/IE000MI53C66-Man_glg_glingd_opports_d_h_eur_acc",
+  "gastos_corrientes": 1.45,
+  "gestora": "MAN ASSET MANAGEMENT",
+  "gestora_finect": "Man Asset Management (Ireland) Limited",
+  "grupo": "MAN GROUP",
+  "kid_leido": "2026-04-14",
+  "minima": 1000.0,
+  "minima_div": "EUR",
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 3,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "IE00B2478W85": {
+  "alta": "2007-09-21",
+  "categoria_vdos": "RFI GLOBAL CORTO PLAZO RENTA FIJA",
+  "cnmv_fecha": "2004-02-12",
+  "cnmv_nombre": "PIMCO FUNDS GLOBAL INVESTORS SERIES PLC",
+  "cnmv_registro": "345",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.36,
+  "com_reembolso": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.36,
+  "costes_operacion": 0.07,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000003YGS&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-12-11",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000000JS6&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000JS6&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000JS6&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-29",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000000JS6&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/IE00B2478W85-Pimco_gis_low_avrg_dur_e_usd_acc",
+  "gastos_corrientes": 1.36,
+  "gestora": "PIMCO GLOBAL ADVISORS",
+  "gestora_finect": "PIMCO Global Advisors (Ireland) Limited",
+  "grupo": "ALLIANZ",
+  "kid_leido": "2026-04-29",
+  "minima": 1000.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 144.9,
+  "revisado": "2026-12-31",
+  "sri": 2,
+  "sri_finect": 2,
+  "traspasable": true
+ },
+ "IE00B283G405": {
+  "alta": "2009-07-24",
+  "categoria_vdos": "RFI GLOBAL CORTO PLAZO RENTA FIJA",
+  "cnmv_fecha": "2004-02-12",
+  "cnmv_nombre": "PIMCO FUNDS GLOBAL INVESTORS SERIES PLC",
+  "cnmv_registro": "345",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.36,
+  "com_reembolso": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.36,
+  "costes_operacion": 0.14,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000003YGS&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-12-11",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000003YGS&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000003YGS&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000003YGS&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-29",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000003YGS&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/IE00B283G405-Pimco_gis_low_avrg_dur_e_eurh_acc",
+  "gastos_corrientes": 1.36,
+  "gestora": "PIMCO GLOBAL ADVISORS",
+  "gestora_finect": "PIMCO Global Advisors (Ireland) Limited",
+  "grupo": "ALLIANZ",
+  "kid_leido": "2026-04-29",
+  "minima": 1000.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 375.5,
+  "revisado": "2026-12-31",
+  "sri": 2,
+  "sri_finect": 2,
+  "traspasable": true
+ },
+ "IE00B4Z6HC18": {
+  "alta": "2010-03-08",
+  "categoria_vdos": "MIXTO FLEXIBLE MIXTOS",
+  "cnmv_fecha": "2002-02-08",
+  "cnmv_nombre": "BNY MELLON GLOBAL FUNDS PLC",
+  "cnmv_registro": "267",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.15,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.61,
+  "costes_entrada": 0.0,
+  "costes_operacion": 0.22,
+  "costes_salida": 0.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000O2W0&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-10-14",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000GXW5&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000GXW5&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000GXW5&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-09-28",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000GXW5&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/IE00B4Z6HC18-Bny_mellon_glbl_rl_ret_eur_a_acc",
+  "gastos_corrientes": 1.61,
+  "gestora": "BNY MELLON FUND MANAGERS",
+  "gestora_finect": "BNY Mellon Fund Management (Lux) S.A.",
+  "grupo": "BNY",
+  "kid_leido": "2026-09-28",
+  "minima": 5000.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-24",
+  "patrimonio_meur": 207.2,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 3,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "IE00B5648R31": {
+  "alta": "2010-03-02",
+  "categoria_vdos": "RVI JAPÓN RENTA VARIABLE",
+  "cnmv_fecha": "2002-09-09",
+  "cnmv_nombre": "MAN FUNDS PLC",
+  "cnmv_registro": "296",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.04,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 0.0,
+  "costes_corrientes": 1.71,
+  "costes_operacion": 0.22,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000T3A7&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-09-16",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000005PN0&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000005PN0&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000005PN0&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-12-15",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000005PN0&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/IE00B5648R31-Man_glg_jpn_corealpha_eq_d_h_eur",
+  "gastos_corrientes": 1.71,
+  "gestora": "MAN ASSET MANAGEMENT",
+  "gestora_finect": "Man Asset Management (Ireland) Limited",
+  "grupo": "MAN GROUP",
+  "kid_leido": "2026-12-15",
+  "minima": 1000.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-24",
+  "patrimonio_meur": 13.7,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "IE00B84J9L26": {
+  "alta": "2012-11-30",
+  "categoria_vdos": "RFI GLOBAL RENTA FIJA",
+  "cnmv_fecha": "2004-02-12",
+  "cnmv_nombre": "PIMCO FUNDS GLOBAL INVESTORS SERIES PLC",
+  "cnmv_registro": "345",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": 0.0,
+  "com_gestion": 1.45,
+  "com_reembolso": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.45,
+  "costes_operacion": 0.18,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0000112G8&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-12-11",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000OZ46&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000OZ46&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000OZ46&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-29",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000OZ46&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/IE00B84J9L26-Pimco_gis_income_e_eur_hedged_acc",
+  "gastos_corrientes": 1.45,
+  "gestora": "PIMCO GLOBAL ADVISORS",
+  "gestora_finect": "PIMCO Global Advisors (Ireland) Limited",
+  "grupo": "ALLIANZ",
+  "kid_leido": "2026-04-29",
+  "minima": 1000.0,
+  "minima_div": "USD",
+  "revisado": "2026-12-31",
+  "sri": 2,
+  "sri_finect": 3,
+  "traspasable": true
+ },
+ "IE00B8BPMF80": {
+  "alta": "2012-12-12",
+  "categoria_vdos": "RVI EUROPA CRECIMIENTO RENTA VARIABLE",
+  "cnmv_fecha": "2013-05-31",
+  "cnmv_nombre": "WELLINGTON MANAGEMENT FUNDS (IRELAND) PLC",
+  "cnmv_registro": "1182",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.4,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 0.7,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.69,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.36,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000OWPF&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-16",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000OWPE&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000OWPE&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000OWPE&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-03-18",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000OWPE&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/IE00B8BPMF80-Wellington_strategic_eurp_eq_eur_d_ac",
+  "gastos_corrientes": 1.69,
+  "gestora": "WELLINGTON MANAGEMENT",
+  "gestora_finect": "Wellington Luxembourg S.à r.l.",
+  "grupo": "WELLINGTON GROUP",
+  "kid_leido": "2026-03-18",
+  "minima": 5000.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 0.0,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 4,
+  "sri_finect": 5,
+  "traspasable": true
+ },
+ "IE00BD4GTQ32": {
+  "alta": "2016-12-12",
+  "categoria_vdos": "RVI INFRAESTRUCTURA RENTA VARIABLE",
+  "cnmv_fecha": "2003-10-30",
+  "cnmv_nombre": "FRANKLIN TEMPLETON GLOBAL FUNDS PLC",
+  "cnmv_registro": "337",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.15,
+  "com_exito": 0.0,
+  "com_exito_finect": 0.0,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.97,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.4,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000YE5J&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-09-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000YE5J&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-02-28",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000YE5J&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-08-31",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000YE5J&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-03-04",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000YE5J&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/IE00BD4GTQ32-Lm_clearbridge_infras_val_a_eur_acc",
+  "gastos_corrientes": 1.97,
+  "gestora": "FRANKLIN TEMPLETON INTERNATIONAL SERVICES",
+  "gestora_finect": "Franklin Templeton International Services S.à r.l.",
+  "grupo": "FRANKLIN TEMPLETON",
+  "kid_leido": "2026-03-04",
+  "minima": 1000.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 574.1,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 3,
+  "sri_finect": 3,
+  "traspasable": true
+ },
+ "IE00BF2ZVB54": {
+  "alta": "2014-05-02",
+  "categoria_vdos": "RVI SALUD RENTA VARIABLE",
+  "cnmv_fecha": "2013-05-31",
+  "cnmv_nombre": "WELLINGTON MANAGEMENT FUNDS (IRELAND) PLC",
+  "cnmv_registro": "1182",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.4,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.25,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.74,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.4,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000002SKU&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-16",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000QHDE&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000QHDE&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000QHDE&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-11-20",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000QHDE&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/IE00BF2ZVB54-Wellington_global_hlthcr_eq_eur_d_ac",
+  "gastos_corrientes": 1.74,
+  "gestora": "WELLINGTON MANAGEMENT",
+  "gestora_finect": "Wellington Luxembourg S.à r.l.",
+  "grupo": "WELLINGTON GROUP",
+  "kid_leido": "2026-11-20",
+  "minima": 5000.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 0.0,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "IE00BHQPTR74": {
+  "alta": "2020-04-20",
+  "categoria_vdos": "RVI SALUD RENTA VARIABLE",
+  "cnmv_fecha": "2013-05-31",
+  "cnmv_nombre": "WELLINGTON MANAGEMENT FUNDS (IRELAND) PLC",
+  "cnmv_registro": "1182",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.4,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.25,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.74,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.45,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000002SKU&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-16",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011UNK&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011UNK&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011UNK&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-05-26",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000011UNK&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/IE00BHQPTR74-Wellington_global_hlthcr_eq_eur_d_ach",
+  "gastos_corrientes": 1.74,
+  "gestora": "WELLINGTON MANAGEMENT",
+  "gestora_finect": "Wellington Luxembourg S.à r.l.",
+  "grupo": "WELLINGTON GROUP",
+  "kid_leido": "2026-05-26",
+  "minima": 5000.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 0.0,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "IE00BHR40R02": {
+  "alta": "2019-12-04",
+  "categoria_vdos": "RVI INFRAESTRUCTURA RENTA VARIABLE",
+  "cnmv_fecha": "2003-10-30",
+  "cnmv_nombre": "FRANKLIN TEMPLETON GLOBAL FUNDS PLC",
+  "cnmv_registro": "337",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.15,
+  "com_exito": 0.0,
+  "com_exito_finect": 0.0,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.97,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.46,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000YE5J&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-09-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000014KKU&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-02-28",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000014KKU&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-08-31",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000014KKU&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-02-19",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000014KKU&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/IE00BHR40R02-Lm_clearbridge_infras_val_a_eurh_acc_ph",
+  "gastos_corrientes": 1.97,
+  "gestora": "FRANKLIN TEMPLETON INTERNATIONAL SERVICES",
+  "gestora_finect": "Franklin Templeton International Services S.à r.l.",
+  "grupo": "FRANKLIN TEMPLETON",
+  "kid_leido": "2026-02-19",
+  "minima": 1000.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 17.3,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 3,
+  "sri_finect": 3,
+  "traspasable": true
+ },
+ "IE00BYVDZH74": {
+  "alta": "2015-11-23",
+  "categoria_vdos": "RVI JAPÓN RENTA VARIABLE",
+  "cnmv_fecha": "2002-09-09",
+  "cnmv_nombre": "MAN FUNDS PLC",
+  "cnmv_registro": "296",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.04,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 0.0,
+  "costes_corrientes": 1.72,
+  "costes_operacion": 0.22,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000T3A7&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-09-16",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000WMT5&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000WMT5&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000WMT5&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-12-15",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000WMT5&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/IE00BYVDZH74-Man_glg_jpn_corealpha_eq_d_eur",
+  "gastos_corrientes": 1.72,
+  "gestora": "MAN ASSET MANAGEMENT",
+  "gestora_finect": "Man Asset Management (Ireland) Limited",
+  "grupo": "MAN GROUP",
+  "kid_leido": "2026-12-15",
+  "minima": 1000.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-24",
+  "patrimonio_meur": 2.7,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU0012119607": {
+  "alta": "2004-01-28",
+  "categoria_vdos": "RF EURO HIGH YIELD RENTA FIJA",
+  "cnmv_fecha": "2002-01-31",
+  "cnmv_nombre": "CANDRIAM BONDS",
+  "cnmv_registro": "266",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.2,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 2.5,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.49,
+  "costes_entrada": 2.5,
+  "costes_operacion": 0.22,
+  "docs": {
+   "Folleto": {
+    "fecha": "2026-09-14",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR04BFK&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04BFK&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04BFK&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-02-18",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR04BFK&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0012119607-Candriam_bds_euro_high_yld_c_eur_cap",
+  "gastos_corrientes": 1.49,
+  "gestora": "CANDRIAM",
+  "gestora_finect": "Candriam",
+  "grupo": "CANDRIAM GROUP",
+  "kid_leido": "2026-02-18",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-28",
+  "patrimonio_meur": 152.2,
+  "revisado": "2026-12-31",
+  "sri": 2,
+  "sri_finect": 3,
+  "traspasable": true
+ },
+ "LU0072462186": {
+  "alta": "2002-08-19",
+  "categoria_vdos": "RVI EUROPA VALOR RENTA VARIABLE",
+  "cnmv_fecha": "1998-11-05",
+  "cnmv_nombre": "BLACKROCK GLOBAL FUNDS",
+  "cnmv_registro": "140",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.45,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.81,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.31,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR053BZ&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-09-17",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR053BM&documenttype=1&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-08-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR053BM&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-02-28",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR053BM&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-09-17",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR053BM&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0072462186-Bgf_european_value_a2",
+  "gastos_corrientes": 1.81,
+  "gestora": "BLACKROCK INVESTMENT MANAGEMENT",
+  "gestora_finect": "BlackRock (Luxembourg) SA",
+  "grupo": "BLACKROCK GROUP",
+  "kid_leido": "2026-09-17",
+  "minima": 5000.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 91.6,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 4,
+  "sri_finect": 5,
+  "traspasable": true
+ },
+ "LU0073232471": {
+  "alta": "1997-02-01",
+  "categoria_vdos": "RVI USA CRECIMIENTO RENTA VARIABLE",
+  "cnmv_fecha": "1999-05-19",
+  "cnmv_nombre": "MORGAN STANLEY INVESTMENT FUNDS",
+  "cnmv_registro": "149",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": 0.0,
+  "com_gestion": 1.4,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.25,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.63,
+  "costes_entrada": 5.25,
+  "costes_operacion": 0.43,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000002OYS&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-18",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04BG3&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04BG3&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04BG3&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-07-21",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR04BG3&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0073232471-Ms_invf_us_growth_a_usd",
+  "gastos_corrientes": 1.63,
+  "gestora": "MORGAN STANLEY",
+  "gestora_finect": "MSIM Fund Management (Ireland) Limited",
+  "grupo": "MORGAN STANLEY",
+  "kid_leido": "2026-07-21",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 1059.3,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 6,
+  "sri_finect": 6,
+  "traspasable": true
+ },
+ "LU0095938881": {
+  "alta": "1998-10-23",
+  "categoria_vdos": "RENT. ABSOLUTA. RENTABILIDAD ABSOLUTA",
+  "cnmv_fecha": "1997-01-15",
+  "cnmv_nombre": "JPMORGAN INVESTMENT FUNDS",
+  "cnmv_registro": "103",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.25,
+  "com_reembolso": 0.5,
+  "com_rendimiento": 1.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.45,
+  "costes_entrada": 5.0,
+  "costes_operacion": 1.36,
+  "costes_salida": 0.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR04N04&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-12-01",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04DM7&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04DM7&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04DM7&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-27",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04DM7&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0095938881-Jpm_global_macro_opps_a_acc_eur",
+  "gastos_corrientes": 1.45,
+  "gestora": "JPMORGAN ASSET MANAGEMENT",
+  "gestora_finect": "JPMorgan Asset Management (Europe) S.à r.l.",
+  "grupo": "JPMORGAN CHASE",
+  "kid_leido": "2026-04-27",
+  "minima": 35000.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 145.2,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 3,
+  "sri_finect": 5,
+  "traspasable": true
+ },
+ "LU0106235293": {
+  "alta": "1998-09-21",
+  "categoria_vdos": "RV EURO RENTA VARIABLE",
+  "cnmv_fecha": "1998-07-22",
+  "cnmv_nombre": "SCHRODER INTERNATIONAL SELECTION FUND",
+  "cnmv_registro": "135",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.31,
+  "com_exito": 0.0,
+  "com_exito_finect": 0.0,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.84,
+  "costes_operacion": 0.31,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000015U5L&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-12-01",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR04AFY&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04AFY&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04AFY&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-07-28",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR04AFY&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0106235293-Schroder_isf_euro_equity_a_acc_eur",
+  "gastos_corrientes": 1.84,
+  "gestora": "SCHRODER INVESTMENT MANAGEMENT",
+  "gestora_finect": "Schroder Investment Management (Europe) S.A.",
+  "grupo": "SCHRODERS",
+  "kid_leido": "2026-07-28",
+  "minima": 1000.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 290.2,
+  "plazo_anos": 3,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 6,
+  "traspasable": true
+ },
+ "LU0125750504": {
+  "alta": "2002-08-29",
+  "categoria_vdos": "RFI GLOBAL HIGH YIELD RENTA FIJA",
+  "cnmv_fecha": "2001-08-24",
+  "cnmv_nombre": "AXA WORLD FUNDS",
+  "cnmv_registro": "239",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": 0.0,
+  "com_gestion": 1.25,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 3.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.52,
+  "costes_entrada": 3.0,
+  "costes_operacion": 0.21,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR067LZ&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-12",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04MFQ&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-05-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04MFQ&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04MFQ&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-02-19",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR04MFQ&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0125750504-Axawf_global_high_yield_bds_a_cap_eur_h",
+  "gastos_corrientes": 1.52,
+  "gestora": "BNP PARIBAS ASSET MANAGEMENT",
+  "gestora_finect": "BNP PARIBAS ASSET MANAGEMENT Europe",
+  "grupo": "BNP PARIBAS",
+  "kid_leido": "2026-02-19",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 108.0,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 2,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU0171305526": {
+  "alta": "2004-01-26",
+  "categoria_vdos": "RVI MATERIAS PRIMAS RENTA VARIABLE",
+  "cnmv_fecha": "1998-11-05",
+  "cnmv_nombre": "BLACKROCK GLOBAL FUNDS",
+  "cnmv_registro": "140",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.45,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.75,
+  "com_reembolso": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000RNE&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": null,
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000000RNE&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0171305526-Bgf_world_gold_a2",
+  "gastos_corrientes": 2.08,
+  "gestora": "BLACKROCK INVESTMENT MANAGEMENT",
+  "gestora_finect": "BlackRock (Luxembourg) SA",
+  "grupo": "BLACKROCK GROUP",
+  "minima": 5000.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 4582.8,
+  "revisado": "2026-12-31",
+  "sri_finect": 6,
+  "traspasable": true
+ },
+ "LU0171310443": {
+  "alta": "2004-01-26",
+  "categoria_vdos": "RVI TECNOLOGÍA RENTA VARIABLE",
+  "cnmv_fecha": "1998-11-05",
+  "cnmv_nombre": "BLACKROCK GLOBAL FUNDS",
+  "cnmv_registro": "140",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.45,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04U3X&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": null,
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR04U3X&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0171310443-Bgf_world_technology_a2",
+  "gastos_corrientes": 1.81,
+  "gestora": "BLACKROCK INVESTMENT MANAGEMENT",
+  "gestora_finect": "BlackRock (Luxembourg) SA",
+  "grupo": "BLACKROCK GROUP",
+  "minima": 5000.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 56.3,
+  "revisado": "2026-12-31",
+  "sri_finect": 5,
+  "traspasable": true
+ },
+ "LU0187079347": {
+  "alta": "2001-05-21",
+  "categoria_vdos": "RVI CONSUMO RENTA VARIABLE",
+  "cnmv_fecha": "2001-10-05",
+  "cnmv_nombre": "ROBECO CAPITAL GROWTH FUNDS",
+  "cnmv_registro": "254",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.71,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.21,
+  "costes_salida": 0.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000LIYB&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-02",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04BXI&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04BXI&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR04BXI&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR04BXI&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0187079347-Robeco_global_consumer_trends_d_",
+  "gastos_corrientes": 1.71,
+  "gestora": "ROBECO ASSET MANAGEMENT",
+  "gestora_finect": "Robeco Institutional Asset Management BV",
+  "grupo": "ROBECO",
+  "kid_leido": "2026-04-30",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 2269.7,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU0203975437": {
+  "alta": "2001-05-21",
+  "categoria_vdos": "RVI GLOBAL RENTA VARIABLE",
+  "cnmv_fecha": "2001-10-05",
+  "cnmv_nombre": "ROBECO CAPITAL GROWTH FUNDS",
+  "cnmv_registro": "254",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.25,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.46,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.44,
+  "costes_salida": 0.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000VV1Q&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-02",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR05VCE&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR05VCE&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR05VCE&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-12-18",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR05VCE&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0203975437-Robeco_bp_global_premium_eqs_d_eur",
+  "gastos_corrientes": 1.46,
+  "gestora": "ROBECO ASSET MANAGEMENT",
+  "gestora_finect": "Robeco Institutional Asset Management BV",
+  "grupo": "ROBECO",
+  "kid_leido": "2026-12-18",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 9868.1,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 3,
+  "sri_finect": 3,
+  "traspasable": true
+ },
+ "LU0208853274": {
+  "alta": "2004-12-21",
+  "categoria_vdos": "RVI MATERIAS PRIMAS RENTA VARIABLE",
+  "cnmv_fecha": "1991-06-14",
+  "cnmv_nombre": "JPMORGAN FUNDS",
+  "cnmv_registro": "25",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.5,
+  "com_rendimiento": 1.0,
+  "com_suscripcion": 5.0,
+  "costes_corrientes": 1.76,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.15,
+  "costes_salida": 0.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000000FG5&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-12-01",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR05S8J&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR05S8J&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR05S8J&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-10-07",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR05S8J&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0208853274-Jpm_global_natural_resources_a_acc_eur",
+  "gastos_corrientes": 1.76,
+  "gestora": "JPMORGAN ASSET MANAGEMENT",
+  "gestora_finect": "JPMorgan Asset Management (Europe) S.à r.l.",
+  "grupo": "JPMORGAN CHASE",
+  "kid_leido": "2026-10-07",
+  "minima": 35000.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 333.6,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 5,
+  "sri_finect": 6,
+  "traspasable": true
+ },
+ "LU0217576759": {
+  "alta": "2005-09-20",
+  "categoria_vdos": "RVI EMERGENTES RENTA VARIABLE",
+  "cnmv_fecha": "1991-06-14",
+  "cnmv_nombre": "JPMORGAN FUNDS",
+  "cnmv_registro": "25",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.5,
+  "com_rendimiento": 1.0,
+  "com_suscripcion": 5.0,
+  "costes_corrientes": 1.73,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.19,
+  "costes_salida": 0.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR05WP8&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-12-01",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR060JU&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR060JU&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR060JU&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-10-07",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR060JU&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0217576759-Jpm_emerging_markets_equity_a_acc_eur",
+  "gastos_corrientes": 1.73,
+  "gestora": "JPMORGAN ASSET MANAGEMENT",
+  "gestora_finect": "JPMorgan Asset Management (Europe) S.à r.l.",
+  "grupo": "JPMORGAN CHASE",
+  "kid_leido": "2026-10-07",
+  "minima": 35000.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 524.0,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 4,
+  "sri_finect": 6,
+  "traspasable": true
+ },
+ "LU0227384020": {
+  "alta": "2005-11-02",
+  "categoria_vdos": "MIXTO FLEXIBLE MIXTOS",
+  "cnmv_fecha": "2003-11-24",
+  "cnmv_nombre": "NORDEA 1",
+  "cnmv_registro": "340",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 3.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.8,
+  "costes_entrada": 3.0,
+  "costes_operacion": 0.22,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR067EZ&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-10-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR067EX&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR067EX&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR067EX&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-10-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR067EX&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0227384020-Nordea_1__stable_return_bp_eur",
+  "gastos_corrientes": 1.8,
+  "gestora": "NORDEA INVESTMENT FUNDS",
+  "gestora_finect": "Nordea Investment Funds SA",
+  "grupo": "NORDEA BANK",
+  "kid_leido": "2026-10-30",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 976.8,
+  "plazo_anos": 3,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri_finect": 3,
+  "traspasable": true
+ },
+ "LU0251661756": {
+  "alta": "2006-04-18",
+  "categoria_vdos": "RF EURO CORTO PLAZO RENTA FIJA",
+  "cnmv_fecha": "2001-08-24",
+  "cnmv_nombre": "AXA WORLD FUNDS",
+  "cnmv_registro": "239",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 0.65,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 3.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 0.85,
+  "costes_entrada": 3.0,
+  "costes_operacion": 0.04,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000Z1U0&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-04-01",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR06XGY&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-05-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR06XGY&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR06XGY&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-02-19",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR06XGY&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0251661756-Axawf_euro_credit_short_dur_a_cap_eur",
+  "gastos_corrientes": 0.85,
+  "gestora": "BNP PARIBAS ASSET MANAGEMENT",
+  "gestora_finect": "BNP PARIBAS ASSET MANAGEMENT Europe",
+  "grupo": "BNP PARIBAS",
+  "kid_leido": "2026-02-19",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 438.6,
+  "plazo_anos": 2,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 2,
+  "sri_finect": 2,
+  "traspasable": true
+ },
+ "LU0260869739": {
+  "alta": "2006-09-01",
+  "categoria_vdos": "RVI USA CRECIMIENTO RENTA VARIABLE",
+  "cnmv_fecha": "1998-06-24",
+  "cnmv_nombre": "FRANKLIN TEMPLETON INVESTMENT FUNDS",
+  "cnmv_registro": "134",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.14,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 1.0,
+  "com_reembolso_max": true,
+  "com_suscripcion": 5.75,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.8,
+  "costes_entrada": 5.75,
+  "costes_operacion": 0.12,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=FOGBR05JGP&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-06",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=FOGBR05JGL&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=FOGBR05JGL&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=FOGBR05JGL&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-02-19",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=FOGBR05JGL&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0260869739-Franklin_us_opportunities_aacceur",
+  "gastos_corrientes": 1.8,
+  "gestora": "FRANKLIN TEMPLETON INTERNATIONAL SERVICES",
+  "gestora_finect": "Franklin Templeton International Services S.à r.l.",
+  "grupo": "FRANKLIN TEMPLETON",
+  "kid_leido": "2026-02-19",
+  "minima": 1000.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 98.6,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 5,
+  "sri_finect": 6,
+  "traspasable": true
+ },
+ "LU0261948904": {
+  "alta": "2002-10-25",
+  "categoria_vdos": "RV ESPAÑA RENTA VARIABLE",
+  "cnmv_fecha": "1997-11-21",
+  "cnmv_nombre": "FIDELITY FUNDS",
+  "cnmv_registro": "124",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.35,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.25,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.9,
+  "costes_entrada": 5.3,
+  "costes_operacion": 0.2,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=FOGBR05KLX&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-26",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=FOGBR05KLX&documenttype=1&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-04-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=FOGBR05KLX&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-10-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=FOGBR05KLX&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-12-11",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=FOGBR05KLX&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0261948904-Fidelity_iberia_aacceur",
+  "gastos_corrientes": 1.9,
+  "gestora": "FIL INVESTMENTS INTERNATIONAL",
+  "gestora_finect": "FIL Investment Management (Luxembourg) S.à r.l.",
+  "grupo": "FIDELITY",
+  "kid_leido": "2026-12-11",
+  "minima": 2500.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 1027.8,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU0264738294": {
+  "alta": "2006-01-03",
+  "categoria_vdos": "RVI INMOBILIARIO INDIRECTO RENTA VARIABLE",
+  "cnmv_fecha": "2004-08-12",
+  "cnmv_nombre": "JANUS HENDERSON HORIZON FUND",
+  "cnmv_registro": "353",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.01,
+  "com_exito": 10.0,
+  "com_exito_finect": 10.0,
+  "com_gestion": 1.2,
+  "com_reembolso": 1.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.89,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.54,
+  "costes_salida": 1.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000QTR1&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-12-07",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000259C&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000259C&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000259C&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-11-06",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000259C&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0264738294-Janus_henderson_hrzn_glblptyeqsa2eur",
+  "gastos_corrientes": 1.89,
+  "gestora": "JANUS HENDERSON INVESTORS",
+  "gestora_finect": "Janus Henderson Investors",
+  "grupo": "JANUS HENDERSON GROUP",
+  "kid_leido": "2026-11-06",
+  "minima": 2500.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 39.8,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU0266117414": {
+  "alta": "2006-10-31",
+  "categoria_vdos": "RVI USA CRECIMIENTO RENTA VARIABLE",
+  "cnmv_fecha": "1999-05-19",
+  "cnmv_nombre": "MORGAN STANLEY INVESTMENT FUNDS",
+  "cnmv_registro": "149",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": 0.0,
+  "com_gestion": 1.4,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.25,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.66,
+  "costes_entrada": 5.25,
+  "costes_operacion": 0.5,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000002OYS&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-18",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000253&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000253&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000253&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-07-21",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000000253&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0266117414-Ms_invf_us_growth_ah_eur",
+  "gastos_corrientes": 1.66,
+  "gestora": "MORGAN STANLEY",
+  "gestora_finect": "MSIM Fund Management (Ireland) Limited",
+  "grupo": "MORGAN STANLEY",
+  "kid_leido": "2026-07-21",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 95.0,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 6,
+  "sri_finect": 6,
+  "traspasable": true
+ },
+ "LU0273158872": {
+  "alta": "2006-11-20",
+  "categoria_vdos": "RVI OTROS SECTORES RENTA VARIABLE",
+  "cnmv_fecha": "2002-06-05",
+  "cnmv_nombre": "DWS INVEST",
+  "cnmv_registro": "292",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.69,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.16,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00001492O&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-09-14",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0000006PG&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0000006PG&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0000006PG&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-12-01",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0000006PG&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0273158872-Dws_invest_global_agribusiness_lc",
+  "gastos_corrientes": 1.69,
+  "gestora": "DWS INVESTMENT",
+  "gestora_finect": "DWS Investment S.A.",
+  "grupo": "DEUTSCHE BANK",
+  "kid_leido": "2026-12-01",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 117.0,
+  "plazo_anos": 7,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU0280435388": {
+  "alta": "2007-05-15",
+  "categoria_vdos": "RVI ENERGÍA RENTA VARIABLE",
+  "cnmv_fecha": "2000-06-23",
+  "cnmv_nombre": "PICTET",
+  "cnmv_registro": "194",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.05,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 2.4,
+  "com_reembolso": 1.0,
+  "com_reembolso_max": true,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.98,
+  "costes_operacion": 0.06,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000AVJ&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-26",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000AVP&documenttype=1&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000AVP&documenttype=4&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-03-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000AVP&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-06-19",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000AVP&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0280435388-Pictetclean_energy_p_eur",
+  "gastos_corrientes": 1.98,
+  "gestora": "PICTET ASSET MANAGEMENT",
+  "gestora_finect": "Pictet Asset Management (Europe) SA",
+  "grupo": "PICTET",
+  "kid_leido": "2026-06-19",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 992.6,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 5,
+  "sri_finect": 6,
+  "traspasable": true
+ },
+ "LU0316494391": {
+  "alta": "2007-09-03",
+  "categoria_vdos": "RVI USA CRECIMIENTO RENTA VARIABLE",
+  "cnmv_fecha": "1998-06-24",
+  "cnmv_nombre": "FRANKLIN TEMPLETON INVESTMENT FUNDS",
+  "cnmv_registro": "134",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.14,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 1.0,
+  "com_reembolso_max": true,
+  "com_suscripcion": 5.75,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.8,
+  "costes_entrada": 5.75,
+  "costes_operacion": 0.19,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=FOGBR05JGP&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-06",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000I3D&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000000I3D&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000000I3D&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-02-19",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000000I3D&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0316494391-Franklin_us_opportunities_aacceurh1",
+  "gastos_corrientes": 1.8,
+  "gestora": "FRANKLIN TEMPLETON INTERNATIONAL SERVICES",
+  "gestora_finect": "Franklin Templeton International Services S.à r.l.",
+  "grupo": "FRANKLIN TEMPLETON",
+  "kid_leido": "2026-02-19",
+  "minima": 1000.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 79.8,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 5,
+  "sri_finect": 6,
+  "traspasable": true
+ },
+ "LU0320896664": {
+  "alta": "2001-10-31",
+  "categoria_vdos": "RVI USA VALOR RENTA VARIABLE",
+  "cnmv_fecha": "2001-10-05",
+  "cnmv_nombre": "ROBECO CAPITAL GROWTH FUNDS",
+  "cnmv_registro": "254",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.71,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.2,
+  "costes_salida": 0.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000001K2F&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-02",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR066FM&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR066FM&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0GBR066FM&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0GBR066FM&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0320896664-Robeco_bp_us_premium_equities_dh_",
+  "gastos_corrientes": 1.71,
+  "gestora": "ROBECO ASSET MANAGEMENT",
+  "gestora_finect": "Robeco Institutional Asset Management BV",
+  "grupo": "ROBECO",
+  "kid_leido": "2026-04-30",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 6734.8,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 5,
+  "traspasable": true
+ },
+ "LU0326422689": {
+  "alta": "2007-10-31",
+  "categoria_vdos": "RVI MATERIAS PRIMAS RENTA VARIABLE",
+  "cnmv_fecha": "1998-11-05",
+  "cnmv_nombre": "BLACKROCK GLOBAL FUNDS",
+  "cnmv_registro": "140",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.45,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.75,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 2.06,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.58,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000002T7W&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-07-01",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000QS4&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-08-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000QS4&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-02-28",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000QS4&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-10-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000QS4&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0326422689-Bgf_world_gold_a2_eur_hedged",
+  "gastos_corrientes": 2.06,
+  "gestora": "BLACKROCK INVESTMENT MANAGEMENT",
+  "gestora_finect": "BlackRock (Luxembourg) SA",
+  "grupo": "BLACKROCK GROUP",
+  "kid_leido": "2026-10-30",
+  "minima": 5000.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 200.7,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 6,
+  "sri_finect": 7,
+  "traspasable": true
+ },
+ "LU0386882277": {
+  "alta": "2008-11-06",
+  "categoria_vdos": "RVI GLOBAL RENTA VARIABLE",
+  "cnmv_fecha": "2000-06-23",
+  "cnmv_nombre": "PICTET",
+  "cnmv_registro": "194",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.06,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 2.4,
+  "com_reembolso": 1.0,
+  "com_reembolso_max": true,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 2.0,
+  "costes_operacion": 0.09,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0000026WL&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-26",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0000026WJ&documenttype=1&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0000026WJ&documenttype=4&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-03-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0000026WJ&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-06-19",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0000026WJ&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0386882277-Pictetglobal_megatrend_sel_p_eur",
+  "gastos_corrientes": 2.0,
+  "gestora": "PICTET ASSET MANAGEMENT",
+  "gestora_finect": "Pictet Asset Management (Europe) SA",
+  "grupo": "PICTET",
+  "kid_leido": "2026-06-19",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 1753.8,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 4,
+  "sri_finect": 5,
+  "traspasable": true
+ },
+ "LU0406802339": {
+  "alta": "2009-11-12",
+  "categoria_vdos": "RVI ECOLOGÍA RENTA VARIABLE",
+  "cnmv_fecha": "1997-09-22",
+  "cnmv_nombre": "BNP PARIBAS FUNDS",
+  "cnmv_registro": "112",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 2.2,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 3.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 2.66,
+  "costes_entrada": 3.0,
+  "costes_operacion": 0.21,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0000106NC&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-10-12",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0000000R2&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0000000R2&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0000000R2&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-09-01",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F0000000R2&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0406802339-Bnp_paribas_climate_impact_cl_c",
+  "gastos_corrientes": 2.66,
+  "gestora": "BNP PARIBAS ASSET MANAGEMENT",
+  "gestora_finect": "BNP Paribas Asset Management Luxembourg",
+  "grupo": "BNP PARIBAS",
+  "kid_leido": "2026-09-01",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-28",
+  "patrimonio_meur": 1088.4,
+  "revisado": "2026-12-31",
+  "sri": 4,
+  "sri_finect": 6,
+  "traspasable": true
+ },
+ "LU0434928536": {
+  "alta": "2001-10-31",
+  "categoria_vdos": "RVI USA VALOR RENTA VARIABLE",
+  "cnmv_fecha": "2001-10-05",
+  "cnmv_nombre": "ROBECO CAPITAL GROWTH FUNDS",
+  "cnmv_registro": "254",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.71,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.17,
+  "costes_salida": 0.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000001K2F&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-02",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000003ZCP&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000003ZCP&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000003ZCP&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000003ZCP&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0434928536-Robeco_bp_us_premium_equities_d_",
+  "gastos_corrientes": 1.71,
+  "gestora": "ROBECO ASSET MANAGEMENT",
+  "gestora_finect": "Robeco Institutional Asset Management BV",
+  "grupo": "ROBECO",
+  "kid_leido": "2026-04-30",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 6734.8,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 5,
+  "traspasable": true
+ },
+ "LU0474970190": {
+  "alta": "2011-06-22",
+  "categoria_vdos": "RVI GLOBAL RENTA VARIABLE",
+  "cnmv_fecha": "2000-06-23",
+  "cnmv_nombre": "PICTET",
+  "cnmv_registro": "194",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.06,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 2.4,
+  "com_reembolso": 1.0,
+  "com_reembolso_max": true,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 2.05,
+  "costes_operacion": 0.09,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F0000026WL&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-26",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000MJR2&documenttype=1&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000MJR2&documenttype=4&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-03-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000MJR2&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-06-19",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000MJR2&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0474970190-Pictetglobal_megatrend_sel_hp_eur",
+  "gastos_corrientes": 2.05,
+  "gestora": "PICTET ASSET MANAGEMENT",
+  "gestora_finect": "Pictet Asset Management (Europe) SA",
+  "grupo": "PICTET",
+  "kid_leido": "2026-06-19",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 92.3,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU0552385295": {
+  "alta": "2011-02-25",
+  "categoria_vdos": "RVI GLOBAL VALOR RENTA VARIABLE",
+  "cnmv_fecha": "1999-05-19",
+  "cnmv_nombre": "MORGAN STANLEY INVESTMENT FUNDS",
+  "cnmv_registro": "149",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": 0.0,
+  "com_gestion": 1.6,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.25,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.83,
+  "costes_entrada": 5.25,
+  "costes_operacion": 0.2,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000Y4CH&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-18",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000LNTQ&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000LNTQ&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000LNTQ&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-07-21",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000LNTQ&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0552385295-Ms_invf_global_opportunity_a",
+  "gastos_corrientes": 1.83,
+  "gestora": "MORGAN STANLEY",
+  "gestora_finect": "MSIM Fund Management (Ireland) Limited",
+  "grupo": "MORGAN STANLEY",
+  "kid_leido": "2026-07-21",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 5286.8,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 5,
+  "sri_finect": 5,
+  "traspasable": true
+ },
+ "LU0552385618": {
+  "alta": "2011-02-25",
+  "categoria_vdos": "RVI GLOBAL VALOR RENTA VARIABLE",
+  "cnmv_fecha": "1999-05-19",
+  "cnmv_nombre": "MORGAN STANLEY INVESTMENT FUNDS",
+  "cnmv_registro": "149",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": 0.0,
+  "com_gestion": 1.6,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.25,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.86,
+  "costes_entrada": 5.25,
+  "costes_operacion": 0.26,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000Y4CH&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-18",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000LNTR&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000LNTR&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000LNTR&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-07-21",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000LNTR&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0552385618-Ms_invf_global_opportunity_ah_eur",
+  "gastos_corrientes": 1.86,
+  "gestora": "MORGAN STANLEY",
+  "gestora_finect": "MSIM Fund Management (Ireland) Limited",
+  "grupo": "MORGAN STANLEY",
+  "kid_leido": "2026-07-21",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 777.0,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 5,
+  "sri_finect": 5,
+  "traspasable": true
+ },
+ "LU0570870567": {
+  "alta": "2011-03-03",
+  "categoria_vdos": "RVI GLOBAL SMALL/MID CAP RENTA VARIABLE",
+  "cnmv_fecha": "2000-01-14",
+  "cnmv_nombre": "COLUMBIA THREADNEEDLE (LUX) I",
+  "cnmv_registro": "177",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.8,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.59,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000M1MK&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-08-01",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000M1MH&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-03-31",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000M1MH&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-10-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000M1MH&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0570870567-Threadneedle_lux_glb_smlr_coms_ae",
+  "gastos_corrientes": 1.8,
+  "gestora": "COLUMBIA THREADNEEDLE INVESTMENTS",
+  "gestora_finect": "Threadneedle Management Luxembourg S.A.",
+  "grupo": "COLUMBIA THREADNEEDLE GROUP",
+  "kid_leido": "2026-10-30",
+  "minima": 2500.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 327.3,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU0599946893": {
+  "alta": "2011-05-02",
+  "categoria_vdos": "MIXTO FLEXIBLE MIXTOS",
+  "cnmv_fecha": "2011-09-06",
+  "cnmv_nombre": "DWS CONCEPT",
+  "cnmv_registro": "988",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 15.0,
+  "com_exito_finect": 15.0,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 15.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.58,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.09,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000MEJN&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-10-20",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000MEJL&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000MEJL&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000MEJL&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-12-01",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000MEJL&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0599946893-Dws_concept_kaldemorgen_eur_lc",
+  "gastos_corrientes": 1.58,
+  "gestora": "DWS INVESTMENT",
+  "gestora_finect": "DWS Investment S.A.",
+  "grupo": "DEUTSCHE BANK",
+  "kid_leido": "2026-12-01",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 4748.1,
+  "plazo_anos": 4,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 3,
+  "sri_finect": 3,
+  "traspasable": true
+ },
+ "LU0605515377": {
+  "alta": "2012-01-30",
+  "categoria_vdos": "RVI GLOBAL VALOR RENTA VARIABLE",
+  "cnmv_fecha": "1997-11-21",
+  "cnmv_nombre": "FIDELITY FUNDS",
+  "cnmv_registro": "124",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.35,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.25,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.9,
+  "costes_entrada": 5.3,
+  "costes_operacion": 0.3,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000SW1U&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-26",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000NO6K&documenttype=1&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-04-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000NO6K&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-10-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000NO6K&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-10-16",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000NO6K&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0605515377-Fidelity_global_dividend_aacceur_h",
+  "gastos_corrientes": 1.9,
+  "gestora": "FIL INVESTMENTS INTERNATIONAL",
+  "gestora_finect": "FIL Investment Management (Luxembourg) S.à r.l.",
+  "grupo": "FIDELITY",
+  "kid_leido": "2026-10-16",
+  "minima": 2500.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 3102.4,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 3,
+  "sri_finect": 5,
+  "traspasable": true
+ },
+ "LU0650147779": {
+  "alta": "2017-12-21",
+  "categoria_vdos": "RVI ENERGÍA RENTA VARIABLE",
+  "cnmv_fecha": "2000-06-23",
+  "cnmv_nombre": "PICTET",
+  "cnmv_registro": "194",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.05,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 2.4,
+  "com_reembolso": 1.0,
+  "com_reembolso_max": true,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 2.04,
+  "costes_operacion": 0.06,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000000AVJ&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-26",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000ZZBB&documenttype=1&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000ZZBB&documenttype=4&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-03-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000ZZBB&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-06-19",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000ZZBB&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0650147779-Pictetclean_energy_hp_eur",
+  "gastos_corrientes": 2.04,
+  "gestora": "PICTET ASSET MANAGEMENT",
+  "gestora_finect": "Pictet Asset Management (Europe) SA",
+  "grupo": "PICTET",
+  "kid_leido": "2026-06-19",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 54.5,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 5,
+  "sri_finect": 5,
+  "traspasable": true
+ },
+ "LU0740858229": {
+  "alta": "2012-03-01",
+  "categoria_vdos": "MIXTO FLEXIBLE MIXTOS",
+  "cnmv_fecha": "1997-01-15",
+  "cnmv_nombre": "JPMORGAN INVESTMENT FUNDS",
+  "cnmv_registro": "103",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.25,
+  "com_reembolso": 0.5,
+  "com_rendimiento": 1.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.4,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.04,
+  "costes_salida": 0.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000NMM4&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-12-01",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000NY97&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000NY97&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000NY97&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-27",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000NY97&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0740858229-Jpm_global_income_a_acc_eur",
+  "gastos_corrientes": 1.4,
+  "gestora": "JPMORGAN ASSET MANAGEMENT",
+  "gestora_finect": "JPMorgan Asset Management (Europe) S.à r.l.",
+  "grupo": "JPMORGAN CHASE",
+  "kid_leido": "2026-04-27",
+  "minima": 35000.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 1019.8,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 3,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU0784383399": {
+  "alta": "2014-05-12",
+  "categoria_vdos": "MIXTO FLEXIBLE MIXTOS",
+  "cnmv_fecha": "1998-11-05",
+  "cnmv_nombre": "BLACKROCK GLOBAL FUNDS",
+  "cnmv_registro": "140",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.45,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.78,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.32,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000T1ET&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-09-17",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000TF6H&documenttype=1&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-08-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000TF6H&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-02-28",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000TF6H&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-29",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000TF6H&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0784383399-Bgf_global_multiasset_inc_a2_eur_h",
+  "gastos_corrientes": 1.78,
+  "gestora": "BLACKROCK INVESTMENT MANAGEMENT",
+  "gestora_finect": "BlackRock (Luxembourg) SA",
+  "grupo": "BLACKROCK GROUP",
+  "kid_leido": "2026-04-29",
+  "minima": 5000.0,
+  "minima_div": "USD",
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 3,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU0823414635": {
+  "alta": "1999-01-01",
+  "categoria_vdos": "RVI ENERGÍA RENTA VARIABLE",
+  "cnmv_fecha": "1997-09-22",
+  "cnmv_nombre": "BNP PARIBAS FUNDS",
+  "cnmv_registro": "112",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 3.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.97,
+  "costes_entrada": 3.0,
+  "costes_operacion": 1.92,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000PXGY&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-10-12",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000PXGZ&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000PXGZ&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000PXGZ&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000PXGZ&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0823414635-Bnp_paribas_energy_transition__c_c",
+  "gastos_corrientes": 1.97,
+  "gestora": "BNP PARIBAS ASSET MANAGEMENT",
+  "gestora_finect": "BNP Paribas Asset Management Luxembourg",
+  "grupo": "BNP PARIBAS",
+  "kid_leido": "2026-06-30",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 164.6,
+  "revisado": "2026-12-31",
+  "sri": 6,
+  "sri_finect": 7,
+  "traspasable": true
+ },
+ "LU0828244219": {
+  "alta": "2012-10-11",
+  "categoria_vdos": "RVI INMOBILIARIO INDIRECTO RENTA VARIABLE",
+  "cnmv_fecha": "2004-08-12",
+  "cnmv_nombre": "JANUS HENDERSON HORIZON FUND",
+  "cnmv_registro": "353",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.01,
+  "com_exito": 10.0,
+  "com_exito_finect": 10.0,
+  "com_gestion": 1.2,
+  "com_reembolso": 1.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.89,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.57,
+  "costes_salida": 1.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000QTR1&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-12-07",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000OS39&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000OS39&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000OS39&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-11-06",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000OS39&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0828244219-Janus_henderson_hrzn_glblptyeqsa2heur",
+  "gastos_corrientes": 1.89,
+  "gestora": "JANUS HENDERSON INVESTORS",
+  "gestora_finect": "Janus Henderson Investors",
+  "grupo": "JANUS HENDERSON GROUP",
+  "kid_leido": "2026-11-06",
+  "minima": 2500.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 3.6,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU0907928575": {
+  "alta": "2013-03-19",
+  "categoria_vdos": "RFI EMERGENTES RENTA FIJA",
+  "cnmv_fecha": "2007-11-08",
+  "cnmv_nombre": "DPAM L",
+  "cnmv_registro": "565",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.07,
+  "com_exito": 0.0,
+  "com_exito_finect": 0.0,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_suscripcion": 2.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.7,
+  "costes_entrada": 2.0,
+  "costes_operacion": 0.3,
+  "costes_salida": 1.7,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000010KP0&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-12-18",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000PQ1P&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000PQ1P&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000PQ1P&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-08-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000PQ1P&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0907928575-Dpam_l_bonds_emerging_markets_sust_l_eur",
+  "gastos_corrientes": 1.7,
+  "gestora": "CA INDOSUEZ FUND SOLUTIONS",
+  "gestora_finect": "Degroof Petercam Asset Management SA",
+  "grupo": "CREDIT AGRICOLE",
+  "kid_leido": "2026-08-31",
+  "minima": 1000.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 14.5,
+  "plazo_anos": 4,
+  "revisado": "2026-12-31",
+  "sfdr": 9,
+  "sri": 3,
+  "sri_finect": 3,
+  "traspasable": false
+ },
+ "LU0918140210": {
+  "alta": "2013-05-22",
+  "categoria_vdos": "RVI USA SMALL/MID CAP RENTA VARIABLE",
+  "cnmv_fecha": "2007-12-14",
+  "cnmv_nombre": "T. ROWE PRICE FUNDS SICAV",
+  "cnmv_registro": "590",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.02,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.6,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.72,
+  "costes_operacion": 0.63,
+  "costes_salida": 0.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000013AL9&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-10-01",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000Q3SH&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000Q3SH&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000Q3SH&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-10-09",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000Q3SH&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU0918140210-T_rowe_price_us_smlr_cm_eq_a_eur",
+  "gastos_corrientes": 1.72,
+  "gestora": "T. ROWE PRICE INTERNATIONAL",
+  "gestora_finect": "T. Rowe Price (Luxembourg) Management S.à r.l.",
+  "grupo": "T. ROWE PRICE GROUP",
+  "kid_leido": "2026-10-09",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 375.3,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU1022658667": {
+  "alta": "2014-02-21",
+  "categoria_vdos": "RF EURO CORTO PLAZO RENTA FIJA",
+  "cnmv_fecha": "1998-06-24",
+  "cnmv_nombre": "FRANKLIN TEMPLETON INVESTMENT FUNDS",
+  "cnmv_registro": "134",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.14,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 0.5,
+  "com_reembolso": 1.0,
+  "com_reembolso_max": true,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 0.6,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.08,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000SS1J&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-06",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000SS1J&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000SS1J&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000SS1J&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-02-19",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000SS1J&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1022658667-Franklin_euro_short_dur_bd_aacceur",
+  "gastos_corrientes": 0.6,
+  "gestora": "FRANKLIN TEMPLETON INTERNATIONAL SERVICES",
+  "gestora_finect": "Franklin Templeton International Services S.à r.l.",
+  "grupo": "FRANKLIN TEMPLETON",
+  "kid_leido": "2026-02-19",
+  "minima": 1000.0,
+  "minima_div": "USD",
+  "plazo_anos": 3,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 2,
+  "sri_finect": 2,
+  "traspasable": true
+ },
+ "LU1162516477": {
+  "alta": "2015-01-07",
+  "categoria_vdos": "MIXTO FLEXIBLE MIXTOS",
+  "cnmv_fecha": "1998-11-05",
+  "cnmv_nombre": "BLACKROCK GLOBAL FUNDS",
+  "cnmv_registro": "140",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.45,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000V44C&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": null,
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000V44C&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1162516477-Bgf_global_multiasset_inc_a2",
+  "gastos_corrientes": 1.78,
+  "gestora": "BLACKROCK INVESTMENT MANAGEMENT",
+  "gestora_finect": "BlackRock (Luxembourg) SA",
+  "grupo": "BLACKROCK GROUP",
+  "minima": 5000.0,
+  "minima_div": "USD",
+  "revisado": "2026-12-31",
+  "sri_finect": 3,
+  "traspasable": true
+ },
+ "LU1261431768": {
+  "alta": "2015-08-07",
+  "categoria_vdos": "RVI GLOBAL VALOR RENTA VARIABLE",
+  "cnmv_fecha": "1997-11-21",
+  "cnmv_nombre": "FIDELITY FUNDS",
+  "cnmv_registro": "124",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.35,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.25,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.9,
+  "costes_entrada": 5.3,
+  "costes_operacion": 0.3,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000SW1U&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-26",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000W42B&documenttype=1&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-04-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000W42B&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-10-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000W42B&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-12-11",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000W42B&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1261431768-Fidelity_global_dividend_aacceur",
+  "gastos_corrientes": 1.9,
+  "gestora": "FIL INVESTMENTS INTERNATIONAL",
+  "gestora_finect": "FIL Investment Management (Luxembourg) S.à r.l.",
+  "grupo": "FIDELITY",
+  "kid_leido": "2026-12-11",
+  "minima": 2500.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 3102.4,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 3,
+  "sri_finect": 3,
+  "traspasable": true
+ },
+ "LU1299306321": {
+  "alta": "2015-11-19",
+  "categoria_vdos": "RF EURO CORTO PLAZO RENTA FIJA",
+  "cnmv_fecha": "2005-12-14",
+  "cnmv_nombre": "CARMIGNAC PORTFOLIO",
+  "cnmv_registro": "392",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.2,
+  "com_exito": 0.0,
+  "com_exito_finect": 0.0,
+  "com_gestion": 1.0,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 1.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.2,
+  "costes_entrada": 1.0,
+  "costes_operacion": 0.13,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000QP5C&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-10-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000WK7J&documenttype=1&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000WK7J&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000WK7J&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-16",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000WK7J&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1299306321-Carmignac_pf_securite_aw_eur_acc",
+  "gastos_corrientes": 1.2,
+  "gestora": "CARMIGNAC GESTION",
+  "gestora_finect": "Carmignac Gestion Luxembourg S.A.",
+  "grupo": "CARMIGNAC",
+  "kid_leido": "2026-04-16",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 726.1,
+  "plazo_anos": 2,
+  "revisado": "2026-12-31",
+  "sri_finect": 2,
+  "traspasable": true
+ },
+ "LU1378878430": {
+  "alta": "2016-04-01",
+  "categoria_vdos": "RVI ASIA EX-JAPÓN VALOR RENTA VARIABLE",
+  "cnmv_fecha": "1999-05-19",
+  "cnmv_nombre": "MORGAN STANLEY INVESTMENT FUNDS",
+  "cnmv_registro": "149",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.6,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.25,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.88,
+  "costes_entrada": 5.25,
+  "costes_operacion": 0.28,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000X0MF&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-18",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000X0M8&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000X0M8&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000X0M8&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-07-21",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000X0M8&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1378878430-Ms_invf_asia_opportunity_a",
+  "gastos_corrientes": 1.88,
+  "gestora": "MORGAN STANLEY",
+  "gestora_finect": "MSIM Fund Management (Ireland) Limited",
+  "grupo": "MORGAN STANLEY",
+  "kid_leido": "2026-07-21",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 656.0,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 5,
+  "sri_finect": 5,
+  "traspasable": true
+ },
+ "LU1378879248": {
+  "alta": "2016-04-01",
+  "categoria_vdos": "RVI ASIA EX-JAPÓN VALOR RENTA VARIABLE",
+  "cnmv_fecha": "1999-05-19",
+  "cnmv_nombre": "MORGAN STANLEY INVESTMENT FUNDS",
+  "cnmv_registro": "149",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.6,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.25,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.91,
+  "costes_entrada": 5.25,
+  "costes_operacion": 0.35,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000X0MF&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-18",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000X0M9&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000X0M9&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000X0M9&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-07-21",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000X0M9&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1378879248-Ms_invf_asia_opportunity_ah_eur",
+  "gastos_corrientes": 1.91,
+  "gestora": "MORGAN STANLEY",
+  "gestora_finect": "MSIM Fund Management (Ireland) Limited",
+  "grupo": "MORGAN STANLEY",
+  "kid_leido": "2026-07-21",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 148.9,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 5,
+  "sri_finect": 5,
+  "traspasable": true
+ },
+ "LU1378994690": {
+  "alta": "2016-06-17",
+  "categoria_vdos": "RVI USA RENTA VARIABLE",
+  "cnmv_fecha": "2011-08-25",
+  "cnmv_nombre": "CAPITAL INTERNATIONAL FUND",
+  "cnmv_registro": "983",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": 0.0,
+  "com_gestion": 1.3,
+  "com_reembolso": 0.0,
+  "com_suscripcion": 5.25,
+  "com_suscripcion_max": true,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000XIXM&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": null,
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000XIXM&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1378994690-Capital_group_invcoamer_lux_b",
+  "gastos_corrientes": 1.45,
+  "gestora": "CAPITAL INTERNATIONAL",
+  "gestora_finect": "Capital International Management Company Sàrl",
+  "grupo": "CAPITAL GROUP",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 258.9,
+  "revisado": "2026-12-31",
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU1378995317": {
+  "alta": "2016-06-17",
+  "categoria_vdos": "RVI USA RENTA VARIABLE",
+  "cnmv_fecha": "2011-08-25",
+  "cnmv_nombre": "CAPITAL INTERNATIONAL FUND",
+  "cnmv_registro": "983",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": 0.0,
+  "com_gestion": 1.3,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.25,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.5,
+  "costes_entrada": 5.25,
+  "costes_operacion": 0.06,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000XDAD&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-19",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000XDA3&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000XDA3&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000XDA3&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-12-17",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000XDA3&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1378995317-Capital_group_invcoamer_lux_bheur",
+  "gastos_corrientes": 1.5,
+  "gestora": "CAPITAL INTERNATIONAL",
+  "gestora_finect": "Capital International Management Company Sàrl",
+  "grupo": "CAPITAL GROUP",
+  "kid_leido": "2026-12-17",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 146.0,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU1391767586": {
+  "alta": "2016-04-20",
+  "categoria_vdos": "RVI FINANCIERO RENTA VARIABLE",
+  "cnmv_fecha": "1997-11-21",
+  "cnmv_nombre": "FIDELITY FUNDS",
+  "cnmv_registro": "124",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.35,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.25,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.9,
+  "costes_entrada": 5.3,
+  "costes_operacion": 0.2,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000QIT8&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-26",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000X4DV&documenttype=1&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-04-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000X4DV&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-10-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000X4DV&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-10-16",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000X4DV&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1391767586-Fidelity_global_financial_svcs_aacceur",
+  "gastos_corrientes": 1.9,
+  "gestora": "FIL INVESTMENTS INTERNATIONAL",
+  "gestora_finect": "FIL Investment Management (Luxembourg) S.à r.l.",
+  "grupo": "FIDELITY",
+  "kid_leido": "2026-10-16",
+  "minima": 2500.0,
+  "minima_div": "USD",
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 4,
+  "sri_finect": 6,
+  "traspasable": true
+ },
+ "LU1442549025": {
+  "alta": "2016-11-02",
+  "categoria_vdos": "MIXTO FLEXIBLE MIXTOS",
+  "cnmv_fecha": "1994-10-24",
+  "cnmv_nombre": "MFS MERIDIAN FUNDS",
+  "cnmv_registro": "68",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.05,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 6.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.92,
+  "costes_entrada": 6.0,
+  "costes_operacion": 0.25,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000Y4Z3&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-10-12",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000Y4YY&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-01-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000Y4YY&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-07-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000Y4YY&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-10-12",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000Y4YY&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1442549025-Mfs_meridian_prudent_capital_a1_eur",
+  "gastos_corrientes": 1.92,
+  "gestora": "MFS INVESTMENT MANAGEMENT",
+  "gestora_finect": "MFS Investment Management Company (Lux) S.à.r.l",
+  "grupo": "MFS",
+  "kid_leido": "2026-10-12",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 10.4,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 3,
+  "sri_finect": 3,
+  "traspasable": true
+ },
+ "LU1442549298": {
+  "alta": "2016-11-02",
+  "categoria_vdos": "MIXTO FLEXIBLE MIXTOS",
+  "cnmv_fecha": "1994-10-24",
+  "cnmv_nombre": "MFS MERIDIAN FUNDS",
+  "cnmv_registro": "68",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.05,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 6.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.99,
+  "costes_entrada": 6.0,
+  "costes_operacion": 0.25,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000Y4Z3&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-10-12",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000Y4Z0&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-01-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000Y4Z0&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-07-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000Y4Z0&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-10-12",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000Y4Z0&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1442549298-Mfs_meridian_prudent_capital_ah1_eur",
+  "gastos_corrientes": 1.99,
+  "gestora": "MFS INVESTMENT MANAGEMENT",
+  "gestora_finect": "MFS Investment Management Company (Lux) S.à.r.l",
+  "grupo": "MFS",
+  "kid_leido": "2026-10-12",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 6.5,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 3,
+  "sri_finect": 3,
+  "traspasable": true
+ },
+ "LU1458463079": {
+  "alta": "2016-10-12",
+  "categoria_vdos": "MIXTO FLEXIBLE MIXTOS",
+  "cnmv_fecha": "1997-01-15",
+  "cnmv_nombre": "JPMORGAN INVESTMENT FUNDS",
+  "cnmv_registro": "103",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.25,
+  "com_reembolso": 0.5,
+  "com_rendimiento": 1.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.45,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.05,
+  "costes_salida": 0.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000XXBR&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-12-01",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000XXBM&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000XXBM&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000XXBM&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-05-28",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000XXBM&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1458463079-Jpm_global_income_cnsrv_a_acc_eur",
+  "gastos_corrientes": 1.45,
+  "gestora": "JPMORGAN ASSET MANAGEMENT",
+  "gestora_finect": "JPMorgan Asset Management (Europe) S.à r.l.",
+  "grupo": "JPMORGAN CHASE",
+  "kid_leido": "2026-05-28",
+  "minima": 35000.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 31.9,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 3,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU1549401203": {
+  "alta": "2017-01-18",
+  "categoria_vdos": "RVI GLOBAL RENTA VARIABLE",
+  "cnmv_fecha": "2001-10-05",
+  "cnmv_nombre": "ROBECO CAPITAL GROWTH FUNDS",
+  "cnmv_registro": "254",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.25,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.46,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.47,
+  "costes_salida": 0.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000VV1Q&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-02",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000YFK0&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000YFK0&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000YFK0&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-12-18",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000YFK0&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1549401203-Robeco_bp_global_premium_eqs_dh_eur",
+  "gastos_corrientes": 1.46,
+  "gestora": "ROBECO ASSET MANAGEMENT",
+  "gestora_finect": "Robeco Institutional Asset Management BV",
+  "grupo": "ROBECO",
+  "kid_leido": "2026-12-18",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 9868.1,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU1582221328": {
+  "alta": "2017-05-10",
+  "categoria_vdos": "RVI USA SMALL/MID CAP RENTA VARIABLE",
+  "cnmv_fecha": "2007-12-14",
+  "cnmv_nombre": "T. ROWE PRICE FUNDS SICAV",
+  "cnmv_registro": "590",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.02,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.6,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.72,
+  "costes_operacion": 0.63,
+  "costes_salida": 0.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000013AL9&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-10-01",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000ZCYW&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000ZCYW&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000ZCYW&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-10-09",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000ZCYW&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1582221328-T_rowe_price_us_smlr_cm_eq_an_eur",
+  "gastos_corrientes": 1.72,
+  "gestora": "T. ROWE PRICE INTERNATIONAL",
+  "gestora_finect": "T. Rowe Price (Luxembourg) Management S.à r.l.",
+  "grupo": "T. ROWE PRICE GROUP",
+  "kid_leido": "2026-10-09",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 177.7,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU1585265066": {
+  "alta": "2017-07-03",
+  "categoria_vdos": "RF EURO CORTO PLAZO RENTA FIJA",
+  "cnmv_fecha": "2017-07-28",
+  "cnmv_nombre": "TIKEHAU FUND",
+  "cnmv_registro": "1623",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 10.0,
+  "com_exito_finect": 10.0,
+  "com_gestion": 1.0,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 10.0,
+  "com_suscripcion": 1.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.14,
+  "costes_operacion": 0.1,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000015L7K&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-07-01",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000015L77&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000015L77&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000015L77&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-27",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000015L77&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1585265066-Tikehau_short_duration_r_eur_acc",
+  "gastos_corrientes": 1.14,
+  "gestora": "TIKEHAU INVESTMENT MANAGEMENT",
+  "gestora_finect": "Tikehau Investment Management",
+  "grupo": "TIKEHAU CAPITAL",
+  "kid_leido": "2026-04-27",
+  "minima": 100.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-28",
+  "patrimonio_meur": 1070.4,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 2,
+  "sri_finect": 2,
+  "traspasable": true
+ },
+ "LU1670724373": {
+  "alta": "2007-04-20",
+  "categoria_vdos": "MIXTO CONSERVADOR GLOBAL MIXTOS",
+  "cnmv_fecha": "2017-02-03",
+  "cnmv_nombre": "M&G (LUX) INVESTMENT FUNDS 1",
+  "cnmv_registro": "1551",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.4,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.25,
+  "com_reembolso": 0.0,
+  "com_suscripcion": 4.0,
+  "costes_corrientes": 1.35,
+  "costes_entrada": 4.0,
+  "costes_operacion": 0.22,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000010L2Z&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-12-15",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000010L39&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-03-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000010L39&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-09-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000010L39&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-06",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000010L39&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1670724373-Mg_lux_optimal_income_a_eur_acc",
+  "gastos_corrientes": 1.35,
+  "gestora": "M&G INVESTMENT MANAGEMENT",
+  "gestora_finect": "M&G Luxembourg S.A.",
+  "grupo": "M&G INVESTMENTS",
+  "kid_leido": "2026-04-06",
+  "minima": 1000.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 3033.7,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 3,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU1822773716": {
+  "alta": "2018-05-23",
+  "categoria_vdos": "RVI TECNOLOGÍA RENTA VARIABLE",
+  "cnmv_fecha": "1998-11-05",
+  "cnmv_nombre": "BLACKROCK GLOBAL FUNDS",
+  "cnmv_registro": "140",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.45,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.78,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.5,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000010UUU&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-09-17",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000010L9L&documenttype=1&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-08-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000010L9L&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-02-28",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000010L9L&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-29",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000010L9L&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1822773716-Bgf_world_technology_a2_eur_h",
+  "gastos_corrientes": 1.77,
+  "gestora": "BLACKROCK INVESTMENT MANAGEMENT",
+  "gestora_finect": "BlackRock (Luxembourg) SA",
+  "grupo": "BLACKROCK GROUP",
+  "kid_leido": "2026-04-29",
+  "minima": 5000.0,
+  "minima_div": "USD",
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 5,
+  "sri_finect": 7,
+  "traspasable": true
+ },
+ "LU1834769124": {
+  "alta": "2018-08-01",
+  "categoria_vdos": "RVI CONSUMO RENTA VARIABLE",
+  "cnmv_fecha": "2001-10-05",
+  "cnmv_nombre": "ROBECO CAPITAL GROWTH FUNDS",
+  "cnmv_registro": "254",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.71,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.24,
+  "costes_salida": 0.0,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000LIYB&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-02",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000010TRY&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000010TRY&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000010TRY&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000010TRY&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1834769124-Robeco_global_consumer_trends_eqs_dh_",
+  "gastos_corrientes": 1.71,
+  "gestora": "ROBECO ASSET MANAGEMENT",
+  "gestora_finect": "Robeco Institutional Asset Management BV",
+  "grupo": "ROBECO",
+  "kid_leido": "2026-04-30",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 2269.7,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU1861215975": {
+  "alta": "2018-09-04",
+  "categoria_vdos": "RVI TECNOLOGÍA RENTA VARIABLE",
+  "cnmv_fecha": "1998-11-05",
+  "cnmv_nombre": "BLACKROCK GLOBAL FUNDS",
+  "cnmv_registro": "140",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.45,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.81,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.91,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001B442&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-09-17",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011366&documenttype=1&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-08-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011366&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-02-28",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011366&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-29",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011366&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1861215975-Bgf_next_generation_technology_a2",
+  "gastos_corrientes": 1.81,
+  "gestora": "BLACKROCK INVESTMENT MANAGEMENT",
+  "gestora_finect": "BlackRock (Luxembourg) SA",
+  "grupo": "BLACKROCK GROUP",
+  "kid_leido": "2026-04-29",
+  "minima": 5000.0,
+  "minima_div": "USD",
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 5,
+  "sri_finect": 7,
+  "traspasable": true
+ },
+ "LU1861216510": {
+  "alta": "2018-09-04",
+  "categoria_vdos": "RVI TECNOLOGÍA RENTA VARIABLE",
+  "cnmv_fecha": "1998-11-05",
+  "cnmv_nombre": "BLACKROCK GLOBAL FUNDS",
+  "cnmv_registro": "140",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.45,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.81,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.97,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001B442&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-09-17",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011361&documenttype=1&market=0&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-08-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011361&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-02-28",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011361&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-04-29",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011361&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1861216510-Bgf_next_generation_technology_a2_eur_h",
+  "gastos_corrientes": 1.81,
+  "gestora": "BLACKROCK INVESTMENT MANAGEMENT",
+  "gestora_finect": "BlackRock (Luxembourg) SA",
+  "grupo": "BLACKROCK GROUP",
+  "kid_leido": "2026-04-29",
+  "minima": 5000.0,
+  "minima_div": "USD",
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 5,
+  "sri_finect": 7,
+  "traspasable": true
+ },
+ "LU1908333054": {
+  "alta": "2018-11-30",
+  "categoria_vdos": "RENT. ABSOLUTA. RENTABILIDAD ABSOLUTA",
+  "cnmv_fecha": "1998-06-24",
+  "cnmv_nombre": "FRANKLIN TEMPLETON INVESTMENT FUNDS",
+  "cnmv_registro": "134",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.14,
+  "com_exito": 15.0,
+  "com_exito_finect": 15.0,
+  "com_gestion": 1.8,
+  "com_reembolso": 1.0,
+  "com_reembolso_max": true,
+  "com_rendimiento": 0.08,
+  "com_suscripcion": 5.75,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.9,
+  "costes_entrada": 5.75,
+  "costes_operacion": 0.67,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000011O7L&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-06",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011O7N&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000011O7N&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000011O7N&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-09-07",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000011O7N&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1908333054-Franklin_k2_alt_strats_apf_acceurh1",
+  "gastos_corrientes": 1.9,
+  "gestora": "FRANKLIN TEMPLETON INTERNATIONAL SERVICES",
+  "gestora_finect": "Franklin Templeton International Services S.à r.l.",
+  "grupo": "FRANKLIN TEMPLETON",
+  "kid_leido": "2026-09-07",
+  "minima": 1000.0,
+  "minima_div": "USD",
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU1914597502": {
+  "alta": "2019-02-14",
+  "categoria_vdos": "DEUDA PRIVADA EURO RENTA FIJA",
+  "cnmv_fecha": "1994-10-24",
+  "cnmv_nombre": "MFS MERIDIAN FUNDS",
+  "cnmv_registro": "68",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 0.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 6.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.13,
+  "costes_entrada": 6.0,
+  "costes_operacion": 0.36,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000013B6L&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-10-12",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000013B6G&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-01-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000013B6G&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-07-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000013B6G&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-10-12",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000013B6G&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1914597502-Mfs_meridian_euro_credit_a1_eur",
+  "gastos_corrientes": 1.13,
+  "gestora": "MFS INVESTMENT MANAGEMENT",
+  "gestora_finect": "MFS Investment Management Company (Lux) S.à.r.l",
+  "grupo": "MFS",
+  "kid_leido": "2026-10-12",
+  "minima": 0.0,
+  "minima_div": "EUR",
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 2,
+  "sri_finect": 2,
+  "traspasable": false
+ },
+ "LU1929549837": {
+  "alta": "2019-01-18",
+  "categoria_vdos": "RENT. ABSOLUTA. RENTABILIDAD ABSOLUTA",
+  "cnmv_fecha": "1998-06-24",
+  "cnmv_nombre": "FRANKLIN TEMPLETON INVESTMENT FUNDS",
+  "cnmv_registro": "134",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.14,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 2.55,
+  "com_reembolso": 1.0,
+  "com_reembolso_max": true,
+  "com_suscripcion": 5.75,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 2.55,
+  "costes_entrada": 5.75,
+  "costes_operacion": 0.61,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000011O7L&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-06",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011X4D&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000011X4D&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000011X4D&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-09-07",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000011X4D&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1929549837-Franklin_k2_alt_strats_a_acc_eur",
+  "gastos_corrientes": 2.55,
+  "gestora": "FRANKLIN TEMPLETON INTERNATIONAL SERVICES",
+  "gestora_finect": "Franklin Templeton International Services S.à r.l.",
+  "grupo": "FRANKLIN TEMPLETON",
+  "kid_leido": "2026-09-07",
+  "minima": 1000.0,
+  "minima_div": "USD",
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU1998907197": {
+  "alta": "2019-06-06",
+  "categoria_vdos": "RENT. ABSOLUTA. VOLAT. BAJA RENTABILIDAD ABSOLUTA",
+  "cnmv_fecha": "2006-09-14",
+  "cnmv_nombre": "AB SICAV I",
+  "cnmv_registro": "444",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": 0.0,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.67,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.23,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00000PA68&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-19",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000013YTU&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-05-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000013YTU&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000013YTU&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-02-25",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000013YTU&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU1998907197-Ab_low_volatility_eq_a_eur",
+  "gastos_corrientes": 1.67,
+  "gestora": "ALLIANCEBERNSTEIN INVESTMENTS",
+  "gestora_finect": "AllianceBernstein (Luxembourg) S.à r.l.",
+  "grupo": "AB GROUP",
+  "kid_leido": "2026-02-25",
+  "minima": 2000.0,
+  "minima_div": "EUR",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 0.2,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": true
+ },
+ "LU2295319219": {
+  "alta": "2021-04-13",
+  "categoria_vdos": "RVI ASIA EX-JAPÓN VALOR RENTA VARIABLE",
+  "cnmv_fecha": "1999-05-19",
+  "cnmv_nombre": "MORGAN STANLEY INVESTMENT FUNDS",
+  "cnmv_registro": "149",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.6,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.25,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.88,
+  "costes_entrada": 5.25,
+  "costes_operacion": 0.28,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000X0MF&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-18",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000016ENI&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000016ENI&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000016ENI&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-07-21",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000016ENI&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU2295319219-Ms_invf_asia_opportunity_a_eur",
+  "gastos_corrientes": 1.88,
+  "gestora": "MORGAN STANLEY",
+  "gestora_finect": "MSIM Fund Management (Ireland) Limited",
+  "grupo": "MORGAN STANLEY",
+  "kid_leido": "2026-07-21",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 8.6,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 5,
+  "sri_finect": 5,
+  "traspasable": true
+ },
+ "LU2295319565": {
+  "alta": "2021-04-13",
+  "categoria_vdos": "RVI USA CRECIMIENTO RENTA VARIABLE",
+  "cnmv_fecha": "1999-05-19",
+  "cnmv_nombre": "MORGAN STANLEY INVESTMENT FUNDS",
+  "cnmv_registro": "149",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.4,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.25,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.63,
+  "costes_entrada": 5.25,
+  "costes_operacion": 0.43,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000002OYS&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-18",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000016ENL&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000016ENL&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000016ENL&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-07-21",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000016ENL&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU2295319565-Ms_invf_us_growth_a_eur",
+  "gastos_corrientes": 1.63,
+  "gestora": "MORGAN STANLEY",
+  "gestora_finect": "MSIM Fund Management (Ireland) Limited",
+  "grupo": "MORGAN STANLEY",
+  "kid_leido": "2026-07-21",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 32.4,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 6,
+  "sri_finect": 6,
+  "traspasable": true
+ },
+ "LU2308174304": {
+  "alta": "2021-04-13",
+  "categoria_vdos": "RVI GLOBAL VALOR RENTA VARIABLE",
+  "cnmv_fecha": "1999-05-19",
+  "cnmv_nombre": "MORGAN STANLEY INVESTMENT FUNDS",
+  "cnmv_registro": "149",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.6,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.25,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.83,
+  "costes_entrada": 5.25,
+  "costes_operacion": 0.2,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00000Y4CH&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-18",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000016LGX&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-12-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000016LGX&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000016LGX&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-07-21",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F000016LGX&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU2308174304-Ms_invf_global_opportunity_a_eur",
+  "gastos_corrientes": 1.83,
+  "gestora": "MORGAN STANLEY",
+  "gestora_finect": "MSIM Fund Management (Ireland) Limited",
+  "grupo": "MORGAN STANLEY",
+  "kid_leido": "2026-07-21",
+  "minima": 0.0,
+  "minima_div": "USD",
+  "patrimonio_fecha": "2026-12-29",
+  "patrimonio_meur": 86.6,
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sri": 5,
+  "sri_finect": 5,
+  "traspasable": true
+ },
+ "LU2400291972": {
+  "alta": "2021-10-27",
+  "categoria_vdos": "RVI TECNOLOGÍA RENTA VARIABLE",
+  "cnmv_fecha": "1998-11-05",
+  "cnmv_nombre": "BLACKROCK GLOBAL FUNDS",
+  "cnmv_registro": "140",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.45,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011Q3S&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": null,
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F000011Q3S&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU2400291972-Bgf_next_generation_technology_a2",
+  "gastos_corrientes": 1.81,
+  "gestora": "BLACKROCK INVESTMENT MANAGEMENT",
+  "gestora_finect": "BlackRock (Luxembourg) SA",
+  "grupo": "BLACKROCK GROUP",
+  "minima": 5000.0,
+  "minima_div": "USD",
+  "revisado": "2026-12-31",
+  "sri_finect": 5,
+  "traspasable": true
+ },
+ "LU2760005947": {
+  "alta": "2024-02-27",
+  "categoria_vdos": "RVI EUROPA CRECIMIENTO RENTA VARIABLE",
+  "cnmv_fecha": "2006-09-14",
+  "cnmv_nombre": "AB SICAV I",
+  "cnmv_registro": "444",
+  "cnmv_tipo": "IIC extranjera",
+  "com_deposito": 0.0,
+  "com_exito": 0.0,
+  "com_exito_finect": null,
+  "com_gestion": 1.5,
+  "com_reembolso": 0.0,
+  "com_rendimiento": 0.0,
+  "com_suscripcion": 5.0,
+  "com_suscripcion_max": true,
+  "costes_corrientes": 1.75,
+  "costes_entrada": 5.0,
+  "costes_operacion": 0.25,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00001JB1J&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-11-19",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001JB1H&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2025-05-31",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001JB1H&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2025-11-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001JB1H&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-02-25",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001JB1H&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/LU2760005947-Ab_european_growth_port_a_eur_acc",
+  "gastos_corrientes": 1.75,
+  "gestora": "ALLIANCEBERNSTEIN INVESTMENTS",
+  "gestora_finect": "AllianceBernstein (Luxembourg) S.à r.l.",
+  "grupo": "AB GROUP",
+  "kid_leido": "2026-02-25",
+  "minima": 2000.0,
+  "minima_div": "EUR",
+  "plazo_anos": 5,
+  "revisado": "2026-12-31",
+  "sfdr": 8,
+  "sri": 4,
+  "sri_finect": 4,
+  "traspasable": false
+ },
+ "NO0013528356": {
+  "com_exito_finect": null,
+  "docs": {
+   "Ficha mensual": {
+    "fecha": "2026-11-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00001SRMS&documenttype=52&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Folleto": {
+    "fecha": "2026-08-14",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001QAO4&documenttype=1&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe anual": {
+    "fecha": "2026-04-30",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00001QAO4&documenttype=4&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "Informe semestral": {
+    "fecha": "2026-06-30",
+    "url": "https://www.finect.com/doclegal?language=451&investmentid=F00001QAO4&documenttype=5&market=1440&investmenttype=1&format=PDF&frame=0"
+   },
+   "KID": {
+    "fecha": "2026-12-10",
+    "url": "https://www.finect.com/doclegal?language=471&investmentid=F00001QAO4&documenttype=299&market=1440&investmenttype=1&format=PDF&frame=0"
+   }
+  },
+  "finect_url": "https://www.finect.com/fondos-inversion/NO0013528356-Dnb_european_defence_eu",
+  "gastos_corrientes": 1.7,
+  "gestora_finect": "DNB Asset Management AS",
+  "kid_leido": "2026-12-10",
+  "revisado": "2026-12-31",
+  "sri": 5,
+  "sri_finect": 6,
+  "traspasable": false
+ },
+ "_actualizado": "2026-12-31"
+}
