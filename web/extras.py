@@ -262,5 +262,24 @@ def anadir_extras(html, avisos):
             html = html.replace(a_, b_)
         else:
             avisos.append("Detalles visuales: no encuentro el color de la diferencia con el benchmark.")
+    # colores de grupo neutros: el rojo y el verde quedan solo para negativo / positivo
+    cambios = {
+        'const COL={"RENTA FIJA":"#2F6EBA","MIXTOS":"#8E44AD","GESTIÓN ALTERNATIVA":"#E67E22","RENTA VARIABLE":"#1F7A4D","TEMÁTICOS Y SECTORIALES":"#C0392B"};':
+            'const COL={"RENTA FIJA":"#2F6EBA","MIXTOS":"#7E5AA8","GESTIÓN ALTERNATIVA":"#B9852B","RENTA VARIABLE":"#1F7F8C","TEMÁTICOS Y SECTORIALES":"#5B6770"};',
+        # el ranking se abre dentro de un grupo (comparar monetarios con temáticos no tiene sentido) y recuerda la elección
+        '$("#rm").onchange=renderRank;$("#rg").onchange=renderRank;renderRank();':
+            '$("#rg").value=store.get("rg",GROUPS[0]);$("#rm").onchange=renderRank;'
+            '$("#rg").onchange=()=>{store.set("rg",$("#rg").value);renderRank()};renderRank();',
+        'colors:xs.map(f=>COL[f.g]||"#2E8B57")}],{horizontal:true});':
+            'colors:xs.map(f=>k!="vol"&&f.r[k]<0?"#C98A84":COL[f.g]||"#2E8B57")}],{horizontal:true});',
+        '<div class="card" id="rbody"></div>':
+            '<div class="card" id="rbody"></div><p class="small">Para comparar con sentido, mejor entre fondos del mismo grupo: '
+            'tienen riesgos y objetivos parecidos. Rentabilidades pasadas no garantizan rentabilidades futuras.</p>',
+    }
+    for a_, b_ in cambios.items():
+        if a_ in html:
+            html = html.replace(a_, b_, 1)
+        else:
+            avisos.append(f"Detalles visuales: no encuentro «{a_[:40]}…».")
     i = html.rindex("</body>")
     return html[:i] + EXTRAS_JS + VISUAL_JS + html[i:]
