@@ -440,6 +440,9 @@ FICHA_CSS = """<style>
 .docs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.docs a{display:inline-flex;flex-direction:column;padding:8px 12px;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--dark);background:#FAFCFB;min-width:120px;transition:background .15s,border-color .15s}
 .docs a:hover{background:#EEF4F0;border-color:var(--mid)}.docs a b{font-size:12px}.docs a span{font-size:10px;color:var(--mut)}
 .kv td{white-space:normal}.kv td:first-child{width:46%}
+.doc-strip{margin-top:4px;padding-top:10px;border-top:1px solid var(--line)}.doc-strip a{min-width:0;padding:6px 10px}
+.ydif{margin-top:4px}.ydif td{text-align:center!important;font-size:12px;padding:4px 2px;border-bottom:0}.ydif td:first-child{text-align:left!important;color:var(--mut);width:70px}
+tr.est{background:#FBF7F0}
 </style>"""
 
 FICHA_JS = r"""<script>
@@ -463,31 +466,54 @@ function fundamentales(f){const x=FI[f.isin];if(!x)return"";
   ["Aportación mínima",x.minima!=null?(x.minima?miles(x.minima)+" "+esc(x.minima_div||""):"Sin mínimo"):"–"],
   x.cnmv_registro?["Registro CNMV",esc((x.cnmv_tipo||"")+" nº "+x.cnmv_registro)+(x.cnmv_fecha?` <span class="small">(${fd(x.cnmv_fecha)})</span>`:"")]:null,
   x.traspasable!=null?["Traspasable sin impacto fiscal",x.traspasable?"Sí <span class=\"small\">(personas físicas residentes en España)</span>":"No"]:null].filter(Boolean);
+ return `<div class="card"><b>Datos fundamentales</b>
+ <div style="margin:10px 0 6px;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="small">Indicador de riesgo (KID)</span>${sri}${x.plazo_anos?`<span class="small">Plazo recomendado: ${x.plazo_anos} año${x.plazo_anos>1?"s":""}</span>`:""}</div>
+ <table class="cmp kv"><tbody>${rows.map(([a,b])=>`<tr><td>${a}</td><td>${b}</td></tr>`).join("")}</tbody></table>
+ ${FI._rev?`<p class="small">Datos revisados el ${fd(FI._rev)}.</p>`:""}</div>`}
+// documentos: franja de botones en la cabecera de la ficha
+function documentos(f){const x=FI[f.isin]||{};
  const docs=(x.docs||[]).map(([n,dd,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer"><b>${esc(n)}</b><span>${dd?fd(dd):"PDF"}</span></a>`).join("")+
   (x.finect_url?`<a href="${esc(x.finect_url)}" target="_blank" rel="noopener noreferrer"><b>Todos los documentos</b><span>Página del fondo en Finect</span></a>`:"");
- return `<div class="grid2"><div class="card"><b>Datos fundamentales</b>
- <div style="margin:10px 0 6px;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="small">Indicador de riesgo (KID)</span>${sri}${x.plazo_anos?`<span class="small">Plazo recomendado: ${x.plazo_anos} año${x.plazo_anos>1?"s":""}</span>`:""}</div>
- <table class="cmp kv"><tbody>${rows.map(([a,b])=>`<tr><td>${a}</td><td>${b}</td></tr>`).join("")}</tbody></table></div>
- <div class="card"><b>Documentos del fondo</b><div class="docs">${docs||'<span class="small">No disponibles.</span>'}</div>
- <p class="small" style="margin-top:10px">Documentos oficiales de la gestora (PDF). Fecha del documento bajo cada enlace.${FI._rev?" Datos fundamentales revisados el "+fd(FI._rev)+".":""}</p></div></div>`}
-function riesgo(f){const r=RI[f.isin]||{},e=B[f.isin]||{};if(!r.fin&&!(e.an&&e.an.length))return"";
+ return docs?`<div class="docs doc-strip">${docs}</div>`:""}
+// una sola tarjeta de riesgo (sin repetir la volatilidad, que va en las cifras clave)
+function riesgo(f,st){const r=RI[f.isin]||{};
  const rec=r.dd==null?"–":r.dd_rec?`Recuperada en ${meses(r.dd_dias)} meses (${fd(r.dd_rec)})`:"Aún no recuperada";
  const neg=v=>v!=null&&v<0?' class="neg"':"";
- let h=`<div class="grid2"><div class="card"><b>Riesgo con datos diarios</b><table class="cmp kv" style="margin-top:6px"><tbody>
- <tr><td>Volatilidad 3 años (anualizada)</td><td>${P(r.vol3)||"–"}</td></tr>
- <tr><td>Ratio de Sharpe 3 años</td><td>${r.sharpe3==null?"–":N2(r.sharpe3)} ${r.rf3!=null?`<span class="small">(activo sin riesgo ${P(r.rf3)} anual, ${f.div=="USD"?"letras del Tesoro EE. UU.":"€STR"})</span>`:""}</td></tr>
- <tr><td>Máxima caída${r.dd_desde?" desde "+fd(r.dd_desde):""}</td><td${neg(r.dd)}>${P(r.dd)||"–"} ${r.dd_pico?`<span class="small">(${fd(r.dd_pico)} → ${fd(r.dd_valle)})</span>`:""}</td></tr>
- <tr><td>Recuperación de esa caída</td><td>${rec}</td></tr>
- <tr><td>Distancia a su máximo del periodo</td><td${neg(r.dd_actual)}>${r.dd_actual==null?"–":r.dd_actual>-0.0005?"En máximos":P(r.dd_actual)}</td></tr></tbody></table>
- <p class="small">Volatilidad y Sharpe con rentabilidades semanales de los últimos 3 años; caídas con el valor liquidativo diario de los últimos 5 años.</p></div>`;
- if(e.an&&e.an.length){h+=`<div class="card"><b>Años naturales frente al benchmark</b><table class="cmp" style="margin-top:6px"><thead><tr><th class="l">Año</th><th>Fondo</th><th>Benchmark</th><th>Diferencia</th></tr></thead><tbody>`+
-  e.an.slice().reverse().map(([y,a,b])=>{const x=b==null?null:a-b;return`<tr><td>${y}${e.fin&&y==+e.fin.slice(0,4)?' <span class="small">(hasta '+fd(e.fin)+')</span>':""}</td><td${neg(a)}>${P(a)}</td><td${neg(b)}>${b==null?"–":P(b)}</td><td${x==null?"":x>=0?' class="best"':' class="neg"'}>${x==null?"–":(x>=0?"+":"")+N2(x*100)+" pp"}</td></tr>`}).join("")+
-  `</tbody></table><p class="small">Benchmark: ${esc(e.of||"")}. Detalle en la pestaña Benchmark.</p></div>`}
- else if(e.sin)h+=`<div class="card"><b>Años naturales frente al benchmark</b><p class="small">${esc(e.sin)}</p></div>`;
- return h+"</div>"}
-const _open=openFicha;
-openFicha=function(f){_open(f);if(!f)return;const k=document.querySelector("#fbody .kpis");
- if(k)k.insertAdjacentHTML("afterend",fundamentales(f));$("#fbody").insertAdjacentHTML("beforeend",riesgo(f))};
+ const filas=[];
+ if(r.fin){filas.push(["Ratio de Sharpe 3 años",`${r.sharpe3==null?"–":N2(r.sharpe3)} ${r.rf3!=null?`<span class="small">(activo sin riesgo ${P(r.rf3)} anual, ${f.div=="USD"?"letras del Tesoro EE. UU.":"€STR"})</span>`:""}`],
+  ["Máxima caída"+(r.dd_desde?" desde "+fd(r.dd_desde):""),`<span${neg(r.dd)}>${P(r.dd)||"–"}</span> ${r.dd_pico?`<span class="small">(${fd(r.dd_pico)} → ${fd(r.dd_valle)})</span>`:""}`],
+  ["Recuperación de esa caída",rec],
+  ["Distancia a su máximo",r.dd_actual==null?"–":r.dd_actual>-0.0005?"En máximos":`<span class="neg">${P(r.dd_actual)}</span>`])}
+ filas.push(["Peor mes (últimos 3 años)",`<span${neg(st.worst)}>${P(st.worst)||"–"}</span>`],["Mejor mes (últimos 3 años)",P(st.best)||"–"],
+  ["Meses en positivo (últimos 3 años)",st.pos==null?"–":Math.round(st.pos*100)+" %"]);
+ return `<div class="card"><b>Riesgo</b><table class="cmp kv" style="margin-top:6px"><tbody>${filas.map(([a,b])=>`<tr><td>${a}</td><td>${b}</td></tr>`).join("")}</tbody></table>
+ <p class="small">${r.fin?"Sharpe con rentabilidades semanales de 3 años; caídas con el valor liquidativo diario de los últimos 5 años; meses, con cierres de mes.":"Con cierres de mes."}</p></div>`}
+// años naturales: un solo gráfico, fondo frente a benchmark
+function anios(f){const e=B[f.isin]||{};let cats,fv,bv=null,nota="";
+ if(e.an&&e.an.length){const fy=e.fin?+e.fin.slice(0,4):null;cats=e.an.map(([y])=>String(y)+(y==fy?"*":""));fv=e.an.map(a=>a[1]);bv=e.an.map(a=>a[2]);
+  if(fy)nota=`* ${fy} hasta el ${fd(e.fin)}. `;nota+=`Benchmark: ${esc(e.of||"")}.`}
+ else{cats=D.years.slice().reverse().concat([D.ytdlab]);fv=f.y.slice().reverse().concat([f.r.ytd]);nota=e.sin?esc(e.sin):""}
+ return{cats,fv,bv,nota}}
+openFicha=function(f){if(!f)return;$("#fq").value=lab(f);store.set("ficha",f.isin);const st=stats(f),r=RI[f.isin]||{};
+ const mets=[[D.curlab,"mtd"],[D.ytdlab,"ytd"],["3 meses","m3"],["6 meses","m6"],["1 año","a1"],["3 años anual.","a3"],["5 años anual.","a5"]];
+ const vol=r.vol3!=null?["Volatilidad 3 años",r.vol3]:["Volatilidad 1 año",f.r.vol];
+ const A=anios(f);
+ $("#fbody").innerHTML=`<div class="card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><div><h2 style="margin:0 0 4px;color:var(--dark)">${esc(nameOf(f))}</h2>
+ <div class="small">${esc(f.isin)} · ${esc(f.div)} · <span class="tag" style="background:${COL[f.g]||"#333"}">${esc(f.g)}</span> ${esc(f.cat)}${f.ms?" · Morningstar: "+esc(f.ms):""}</div></div>
+ <div style="text-align:right"><div class="small">Último VL${f.est?" (estimado)":""}</div><b style="font-size:20px">${N2(f.vl)}</b><div class="small">${fd(f.fecha)}</div></div></div>
+ <p class="desc">${esc(f.d)}</p>${f.est?'<p class="small" style="margin:0 0 6px">Valor liquidativo en euros calculado a partir de su clase en dólares y el tipo de cambio del BCE (ver Metodología).</p>':""}${documentos(f)}</div>
+ <div class="kpis" style="margin-bottom:14px">${mets.map(([t,k])=>`<div class="kpi"><span class="small">${esc(t)}</span><b style="color:${f.r[k]<0?"var(--neg)":"var(--dark)"}">${P(f.r[k])||"–"}</b></div>`).join("")}
+ <div class="kpi"><span class="small">${vol[0]}</span><b>${P(vol[1])||"–"}</b></div></div>
+ <div class="grid2"><div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><b>Evolución de 100 €</b><span class="seg" id="fseg">${[["12","1 año"],["36","3 años"],["60","5 años"],["max","Todo"]].map(([k,t])=>`<button data-k="${k}" class="${String(fPer)==k?"on":""}">${t}</button>`).join("")}</span></div><div id="fline"></div><div class="small" id="fdd"></div></div>
+ <div class="card"><b>Años naturales${A.bv?" frente al benchmark":""}</b><div id="fyears"></div><div id="fydif"></div><p class="small">${A.nota}</p></div></div>
+ <div class="grid2">${fundamentales(f)||'<div class="card small">Sin datos fundamentales: consúltelos en los documentos.</div>'}${riesgo(f,st)}</div>`;
+ const draw=()=>{const rb=rebase([f],fPer);lineChart($("#fline"),M.slice(rb.start),[{n:nameOf(f),c:COL[f.g]||"#1F6E43",v:rb.series[0]}]);
+  const dd=maxDD(rb.series[0]);$("#fdd").textContent=dd==null?"":"Máxima caída en el periodo (cierres de mes): "+P(dd)};draw();
+ document.querySelectorAll("#fseg button").forEach(b=>b.onclick=()=>{fPer=b.dataset.k=="max"?"max":+b.dataset.k;document.querySelectorAll("#fseg button").forEach(x=>x.classList.toggle("on",x==b));draw()});
+ const ser=[{n:"Fondo",c:COL[f.g]||"#1F6E43",v:A.fv}];if(A.bv)ser.push({n:"Benchmark",c:"#A9B4AF",v:A.bv});
+ barChart($("#fyears"),A.cats,ser,{h:230});
+ if(A.bv)$("#fydif").innerHTML=`<table class="cmp ydif"><tbody><tr><td>Diferencia</td>${A.cats.map((c,i)=>{const x=A.bv[i]==null||A.fv[i]==null?null:A.fv[i]-A.bv[i];
+  return`<td${x==null?"":x>=0?' class="best"':' class="bneg"'}><span class="small">${c}</span><br>${x==null?"–":(x>=0?"+":"")+N2(x*100,1)+" pp"}</td>`}).join("")}</tr></tbody></table>`};
 const i=COLS.findIndex(c=>c[0]=="vol");COLS.splice(i+1,0,["sri","Riesgo"],["oc","Gastos corr."]);
 renderTable();const cur=byIsin[store.get("ficha","")]||F[0];openFicha(cur);
 })();
@@ -521,7 +547,7 @@ def adaptar_a_web(html, fecha_datos):
     """Textos de la versión web (la lógica y las cifras son las mismas que las del archivo del correo)."""
     cambios = {
         '" · Archivo generado el "+D.generado+"."':
-            '" · Web actualizada el "+D.generado+" (cada día laborable)."',
+            '" · Web actualizada el "+D.generado+"."',
         "Es un único archivo: guárdalo en tu ordenador o en una carpeta compartida y ábrelo con doble clic (Edge, Chrome…). "
         "Funciona sin internet y no envía datos a ningún sitio. Cada mes llega una versión nueva en el correo de la Lista AAA: sustituye la anterior.":
             "Esta es la versión web: se actualiza sola cada día laborable con el último valor liquidativo publicado de cada fondo. "
@@ -533,7 +559,33 @@ def adaptar_a_web(html, fecha_datos):
         if a not in html:
             raise RuntimeError(f"No encuentro el texto a adaptar: {a[:60]}…")
         html = html.replace(a, b)
+    html = textos_cliente(html)
     return html.replace("<head>", '<head><meta name="robots" content="noindex,nofollow">', 1)
+
+
+NOTAS_CLIENTE = r"""$("#nbody").innerHTML=`<h3 style="margin-top:0">Metodología y fuentes</h3>
+<p>${esc(D.sub)}. La web se actualiza cada día laborable con el último valor liquidativo publicado de cada fondo.</p>
+<p><b>Rentabilidades.</b> Calculadas con el valor liquidativo, netas de las comisiones del fondo (clases de acumulación). Las de 3 y 5 años, anualizadas. Gráficos, años naturales y peor o mejor mes, con cierres de mes (último: ${esc(D.cierre||"")}); volatilidad, ratio de Sharpe y máxima caída, con datos diarios o semanales (se indica en cada caso).</p>
+<p><b>Benchmark.</b> Índice de referencia oficial de cada fondo según su documentación. Cuando el índice no es de acceso público, se aproxima con fondos cotizados (ETF) que lo replican; el detalle está en la pestaña Benchmark.</p>
+<p><b>Fuentes.</b> Valores liquidativos: FT Markets. Datos fundamentales, costes e indicador de riesgo: documentos de la gestora (KID y folleto), quefondos.com y Finect.</p>
+<p><b>Clases estimadas.</b> En las clases en euros que no publican valor liquidativo diario, se calcula a partir de su clase en dólares y el tipo de cambio del BCE; en su ficha se indica.</p>
+<p class="small">Rentabilidades pasadas no garantizan rentabilidades futuras. Información orientativa; las descripciones son un resumen propio y no sustituyen al folleto ni al documento de datos fundamentales (KID).</p>`;"""
+
+
+def textos_cliente(html):
+    """Textos pensados para enseñar la web a clientes: sin referencias internas."""
+    a = "Información orientativa para uso interno; las descripciones son un resumen propio y no sustituyen al folleto ni al KID."
+    if a in html:
+        html = html.replace(a, "Información orientativa; las descripciones son un resumen propio y no sustituyen al folleto ni al documento de datos fundamentales (KID).")
+    else:
+        avisos.append("Textos para clientes: no encuentro el aviso legal del pie.")
+    i = html.find('$("#nbody").innerHTML=`'); j = html.find("`;", i)
+    if i >= 0 and j > i:
+        html = html[:i] + NOTAS_CLIENTE + html[j + 2:]
+    else:
+        avisos.append("Textos para clientes: no encuentro la pestaña Notas.")
+    html = html.replace('<button data-p="notas">Notas</button>', '<button data-p="notas">Metodología</button>', 1)
+    return html
 
 
 def main():
@@ -556,8 +608,9 @@ def main():
     n = actualizar_periodos(d)
     print(f"Rentabilidades por periodo recalculadas hasta el último VL: {n} fondos")
     mes_cierre = d["sub"].split("(", 1)[1].split(")", 1)[0] if "(" in d["sub"] else "último cierre de mes"
-    d["sub"] = (f"Rentabilidades hasta el último VL de cada fondo (columna Fecha); '{d['curlab']}' y '{d['ytdlab']}' "
-                f"también. Gráficos, años naturales y volatilidad, con cierres de mes (hasta {mes_cierre}).")
+    ult = max((f["fecha"] for f in d.get("funds", []) if f.get("fecha")), default=None)
+    d["sub"] = f"Datos al {ult[8:10]}/{ult[5:7]}/{ult[:4]}" if ult else "Datos al último valor liquidativo"
+    d["cierre"] = mes_cierre
     try:
         bench = datos_benchmark(d)
     except Exception as e:   # la pestaña es un añadido: si falla, se publica el resto igual
