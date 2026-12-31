@@ -196,6 +196,57 @@ pintarFilas();
 </script>"""
 
 
+VISUAL_CSS = r"""<style>
+/* paleta y tipografía: cambiar aquí para adaptarlo a la guía de estilo del banco */
+:root{--neg:#A33A30;--gris:#7A8580;--sombra:0 1px 2px rgba(20,40,30,.06),0 2px 8px rgba(20,40,30,.05)}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+td,.kpi b,.big,svg text{font-variant-numeric:tabular-nums}svg text{font-family:inherit}
+header{background:linear-gradient(100deg,#1F3B2D 0%,#28503C 100%)}header h1{letter-spacing:.2px;font-weight:600}
+.card,.kpi{box-shadow:var(--sombra);border-color:#E6EBE8}.kpi{transition:transform .15s,box-shadow .15s}
+.kpi:hover{transform:translateY(-1px);box-shadow:0 3px 12px rgba(20,40,30,.09)}
+nav{box-shadow:0 1px 4px rgba(0,0,0,.05)}nav button{transition:color .15s,border-color .2s}nav button:hover{color:var(--dark)}
+.bneg{color:var(--gris)}
+#qnav{margin-left:auto;align-self:center;min-width:280px;font-size:12px;padding:5px 9px}#qnav+#presbtn{margin-left:0}
+/* gráficos: las líneas se dibujan de izquierda a derecha y las barras aparecen */
+svg path.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:dibuja .9s cubic-bezier(.4,0,.2,1) forwards}
+@keyframes dibuja{to{stroke-dashoffset:0}}
+svg.aparece rect[fill]:not([fill=transparent]){animation:aparece .5s ease both}@keyframes aparece{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){svg path.draw{animation:none;stroke-dashoffset:0}svg.aparece rect{animation:none}.panel.on{animation:none}}
+@media print{#qnav{display:none}.card,.kpi{box-shadow:none}svg path.draw{animation:none;stroke-dashoffset:0;stroke-dasharray:none}}
+</style>"""
+
+VISUAL_JS = r"""<script>
+(function(){
+const quieto=()=>document.body.classList.contains("printing")||matchMedia("(prefers-reduced-motion: reduce)").matches;
+// líneas: se animan solo cuando cambia lo que se dibuja (no al mover controles que redibujan lo mismo)
+const _lc=lineChart;
+lineChart=function(el,labels,series,o){_lc(el,labels,series,o);if(!el||quieto())return;
+ const k=(labels[0]||"")+"|"+labels.length+"|"+series.map(s=>s.n).join(",");if(el.dataset.ak===k)return;el.dataset.ak=k;
+ el.querySelectorAll('svg path[fill="none"]').forEach(p=>{p.setAttribute("pathLength","1");p.classList.add("draw")})};
+const _bc=barChart;
+barChart=function(el,cats,series,o){_bc(el,cats,series,o);if(!el||quieto())return;
+ const k=cats.join(",")+"|"+series.map(s=>s.n).join(",");if(el.dataset.ak===k)return;el.dataset.ak=k;
+ const sv=el.querySelector("svg");if(!sv)return;sv.classList.add("aparece");
+ sv.querySelectorAll("rect").forEach((r,i)=>r.style.animationDelay=Math.min(i*18,450)+"ms")};
+// cifras clave que cuentan hasta su valor al abrir la ficha de un fondo
+function fmtES(v,dec){const s=Math.abs(v).toFixed(dec).split(".");return(v<0?"-":"")+s[0].replace(/\B(?=(\d{3})+(?!\d))/g,".")+(dec?","+s[1]:"")}
+function cuenta(b){const m=b.textContent.trim().match(/^([+-]?)(\d{1,3}(?:\.\d{3})*|\d+)(?:,(\d+))?(.*)$/);if(!m)return;
+ const dec=m[3]?m[3].length:0,fin=parseFloat(m[2].replace(/\./g,"")+(dec?"."+m[3]:""))*(m[1]=="-"?-1:1),suf=m[4],pre=m[1]=="+"?"+":"";
+ if(!isFinite(fin))return;const t0=performance.now(),dur=700;
+ const paso=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);b.textContent=(fin>=0?pre:"")+fmtES(fin*e,dec)+suf;if(p<1)requestAnimationFrame(paso)};
+ requestAnimationFrame(paso)}
+let ultima="";const _of=openFicha;
+openFicha=function(f){_of(f);if(!f||quieto()||f.isin===ultima){if(f)ultima=f.isin;return}ultima=f.isin;
+ document.querySelectorAll("#fbody .kpis .kpi b, #fbody .card:first-of-type b[style*='font-size:20px']").forEach(cuenta)};
+// buscador siempre a mano en la barra de pestañas: abre la ficha del fondo
+const nav=document.querySelector("nav"),pb=document.getElementById("presbtn");
+const q=document.createElement("input");q.id="qnav";q.type="search";q.setAttribute("list","dl");q.placeholder="Ir a la ficha de un fondo (nombre o ISIN)…";
+nav.insertBefore(q,pb||null);
+q.onchange=()=>{const f=find(q.value);if(!f)return;const b=nav.querySelector('button[data-p="ficha"]');if(b)b.click();openFicha(f);q.value="";q.blur();window.scrollTo({top:0,behavior:"smooth"})};
+})();
+</script>"""
+
+
 def anadir_extras(html, avisos):
     a = '<button data-p="ranking">Ranking</button>'
     b = '<section id="ranking" class="panel">'
@@ -203,6 +254,13 @@ def anadir_extras(html, avisos):
         avisos.append("Herramientas (cartera, simulador, PDF): no encuentro dónde añadirlas."); return html
     html = html.replace(a, '<button data-p="cartera">Cartera</button><button data-p="simulador">Simulador</button>' + a, 1)
     html = html.replace(b, EXTRAS_HTML + b, 1)
-    html = html.replace("</head>", EXTRAS_CSS + "</head>", 1)
+    html = html.replace("</head>", EXTRAS_CSS + VISUAL_CSS + "</head>", 1)
+    # frente al benchmark: verde cuando lo bate, gris (no rojo) cuando queda por detrás
+    for a_, b_ in (("(x>=0?' class=\"best\"':' class=\"neg\"')", "(x>=0?' class=\"best\"':' class=\"bneg\"')"),
+                   ("(x>=0?' style=\"color:#006100\"':' class=\"neg\"')", "(x>=0?' style=\"color:#006100\"':' class=\"bneg\"')")):
+        if a_ in html:
+            html = html.replace(a_, b_)
+        else:
+            avisos.append("Detalles visuales: no encuentro el color de la diferencia con el benchmark.")
     i = html.rindex("</body>")
-    return html[:i] + EXTRAS_JS + html[i:]
+    return html[:i] + EXTRAS_JS + VISUAL_JS + html[i:]
