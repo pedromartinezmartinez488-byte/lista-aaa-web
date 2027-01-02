@@ -369,7 +369,7 @@ def riesgo_fondo(s, rfs):
 
 
 BENCH_HTML = """<section id="benchmark" class="panel">
- <div class="tools"><input id="bq" list="dl" placeholder="Escribe para buscar un fondo…" style="min-width:420px"></div>
+ <div class="tools"><input id="bq" list="dl" placeholder="Escribe para buscar un fondo…" style="min-width:min(420px,100%)"></div>
  <div id="bbody"></div>
  <div class="card" style="padding:0;overflow:auto;max-height:70vh"><table id="btbl"><thead><tr><th class="l">Fondo</th><th class="l">Benchmark oficial</th><th>1 año fondo</th><th>1 año bench.</th><th>Dif. 1 año</th><th>Dif. 3 años anual.</th><th>Dif. 5 años anual.</th></tr></thead><tbody></tbody></table></div>
  <p class="small">Benchmark oficial según el folleto, KID o ficha de cada gestora. Como los índices oficiales no se publican gratis, se calculan con el ETF o fondo índice que los replica, sin sus comisiones. Las clases cubiertas se comparan con el índice cubierto a euros y las clases en dólares con el índice en dólares. Rentabilidades medidas entre las mismas fechas que el fondo, hasta su último VL. Pulsa en una fila para ver el detalle.</p>
@@ -399,7 +399,7 @@ function renderB(f){const box=$("#bbody");if(!f){box.innerHTML="";return}const e
   lineChart($("#bchart"),T.slice(s),[{n:nameOf(f),c:SC[0],v:e.vf.slice(s).map(v=>v==null?null:v/e.vf[s]*100)},{n:"Benchmark",c:SC[2],v:e.vb.slice(s).map(v=>v==null?null:v/e.vb[s]*100)}])};
  draw();document.querySelectorAll("#bseg button").forEach(b=>b.onclick=()=>{bwin=+b.dataset.m;store.set("bwin",bwin);document.querySelectorAll("#bseg button").forEach(x=>x.classList.toggle("on",x==b));draw()})}
 function renderBT(){let g="",h="";for(const f of F){const e=B[f.isin];if(!e)continue;if(f.g!=g){g=f.g;h+=`<tr class="grp"><td colspan="7">${esc(g)}</td></tr>`}
- const rf=e.rf||{},rb=e.rb||{},c=v=>`<td${v!=null&&v<0?' class="neg"':""}>${v==null?"–":P(v)}</td>`,dd=k=>{const x=dif(rf[k],rb[k]);return `<td${x!=null?(x>=0?' style="color:#006100"':' class="neg"'):""}>${x==null?"–":(x>=0?"+":"")+N2(x*100)+" pp"}</td>`};
+ const rf=e.rf||{},rb=e.rb||{},c=v=>`<td${v!=null&&v<0?' class="neg"':""}>${v==null?"–":P(v)}</td>`,dd=k=>{const x=dif(rf[k],rb[k]);return `<td${x!=null?(x>=0?' style="color:var(--pos)"':' class="neg"'):""}>${x==null?"–":(x>=0?"+":"")+N2(x*100)+" pp"}</td>`};
  h+=`<tr data-i="${f.isin}"><td class="l">${esc(nameOf(f))}</td><td class="l" style="white-space:normal;min-width:260px;font-size:12px">${esc(e.of)}</td>${c(rf.a1)}${c(rb.a1)}${dd("a1")}${dd("a3")}${dd("a5")}</tr>`}
  const tb=$("#btbl tbody");tb.innerHTML=h;tb.querySelectorAll("tr[data-i]").forEach(r=>r.onclick=()=>{renderB(byIsin[r.dataset.i]);window.scrollTo(0,0)})}
 $("#bq").onchange=()=>renderB(find($("#bq").value));
@@ -434,15 +434,16 @@ def datos_fichas(d):
 
 
 FICHA_CSS = """<style>
-.sri{display:inline-flex;gap:3px;vertical-align:middle}.sri i{width:22px;height:22px;border-radius:4px;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:11px;color:#8a948f;background:#EEF1EF;border:1px solid var(--line)}
+:root{--dark:var(--txt);--mid:var(--axis)}
+.sri{display:inline-flex;gap:3px;vertical-align:middle}.sri i{width:22px;height:22px;border-radius:4px;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:11px;color:var(--mut);background:var(--grp);border:1px solid var(--line)}
 .sri i.on{color:#fff;font-weight:bold;border-color:transparent;transform:scale(1.12);box-shadow:0 1px 3px rgba(0,0,0,.25)}
 .sri-b{display:inline-block;min-width:22px;padding:1px 6px;border-radius:4px;color:#fff;font-weight:bold;font-size:11px;text-align:center}
-.docs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.docs a{display:inline-flex;flex-direction:column;padding:8px 12px;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--dark);background:#FAFCFB;min-width:120px;transition:background .15s,border-color .15s}
-.docs a:hover{background:#EEF4F0;border-color:var(--mid)}.docs a b{font-size:12px}.docs a span{font-size:10px;color:var(--mut)}
+.docs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.docs a{display:inline-flex;flex-direction:column;padding:8px 12px;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--txt);background:var(--card);min-width:120px;transition:background .15s,border-color .15s}
+.docs a:hover{background:var(--hover);border-color:var(--brand)}.docs a b{font-size:12px}.docs a span{font-size:10px;color:var(--mut)}
 .kv td{white-space:normal}.kv td:first-child{width:46%}
-.doc-strip{margin-top:4px;padding-top:10px;border-top:1px solid var(--line)}.doc-strip a{min-width:0;padding:6px 10px}
+.doc-strip{margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}.doc-strip a{min-width:0;padding:6px 10px}
 .ydif{margin-top:4px}.ydif td{text-align:center!important;font-size:12px;padding:4px 2px;border-bottom:0}.ydif td:first-child{text-align:left!important;color:var(--mut);width:70px}
-tr.est{background:#FBF7F0}
+td.bneg{color:var(--mut)}
 </style>"""
 
 FICHA_JS = r"""<script>
@@ -498,8 +499,8 @@ openFicha=function(f){if(!f)return;$("#fq").value=lab(f);store.set("ficha",f.isi
  const mets=[[D.curlab,"mtd"],[D.ytdlab,"ytd"],["3 meses","m3"],["6 meses","m6"],["1 año","a1"],["3 años anual.","a3"],["5 años anual.","a5"]];
  const vol=r.vol3!=null?["Volatilidad 3 años",r.vol3]:["Volatilidad 1 año",f.r.vol];
  const A=anios(f);
- $("#fbody").innerHTML=`<div class="card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><div><h2 style="margin:0 0 4px;color:var(--dark)">${esc(nameOf(f))}</h2>
- <div class="small">${esc(f.isin)} · ${esc(f.div)} · <span class="tag" style="background:${COL[f.g]||"#333"}">${esc(f.g)}</span> ${esc(f.cat)}${f.ms?" · Morningstar: "+esc(f.ms):""}</div></div>
+ $("#fbody").innerHTML=`<div class="card"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><div style="flex:1;min-width:260px"><h2 style="margin:0 0 5px;font-size:20px">${starBtn(f)} ${esc(nameOf(f))}</h2>
+ <div class="small">${esc(f.isin)} · ${esc(f.div)} · <span class="dot" style="background:${GC[f.g]}"></span>${esc(f.g)} · ${esc(f.cat)}${f.ms?" · Morningstar: "+esc(f.ms):""}</div></div>
  <div style="text-align:right"><div class="small">Último VL${f.est?" (estimado)":""}</div><b style="font-size:20px">${N2(f.vl)}</b><div class="small">${fd(f.fecha)}</div></div></div>
  <p class="desc">${esc(f.d)}</p>${f.est?'<p class="small" style="margin:0 0 6px">Valor liquidativo en euros calculado a partir de su clase en dólares y el tipo de cambio del BCE (ver Metodología).</p>':""}${documentos(f)}</div>
  <div class="kpis" style="margin-bottom:14px">${mets.map(([t,k])=>`<div class="kpi"><span class="small">${esc(t)}</span><b style="color:${f.r[k]<0?"var(--neg)":"var(--dark)"}">${P(f.r[k])||"–"}</b></div>`).join("")}
@@ -507,10 +508,10 @@ openFicha=function(f){if(!f)return;$("#fq").value=lab(f);store.set("ficha",f.isi
  <div class="grid2"><div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><b>Evolución de 100 €</b><span class="seg" id="fseg">${[["12","1 año"],["36","3 años"],["60","5 años"],["max","Todo"]].map(([k,t])=>`<button data-k="${k}" class="${String(fPer)==k?"on":""}">${t}</button>`).join("")}</span></div><div id="fline"></div><div class="small" id="fdd"></div></div>
  <div class="card"><b>Años naturales${A.bv?" frente al benchmark":""}</b><div id="fyears"></div><div id="fydif"></div><p class="small">${A.nota}</p></div></div>
  <div class="grid2">${fundamentales(f)||'<div class="card small">Sin datos fundamentales: consúltelos en los documentos.</div>'}${riesgo(f,st)}</div>`;
- const draw=()=>{const rb=rebase([f],fPer);lineChart($("#fline"),M.slice(rb.start),[{n:nameOf(f),c:COL[f.g]||"#1F6E43",v:rb.series[0]}]);
+ const draw=()=>{const rb=rebase([f],fPer);lineChart($("#fline"),M.slice(rb.start),[{n:nameOf(f),c:"var(--brand)",v:rb.series[0]}]);
   const dd=maxDD(rb.series[0]);$("#fdd").textContent=dd==null?"":"Máxima caída en el periodo (cierres de mes): "+P(dd)};draw();
  document.querySelectorAll("#fseg button").forEach(b=>b.onclick=()=>{fPer=b.dataset.k=="max"?"max":+b.dataset.k;document.querySelectorAll("#fseg button").forEach(x=>x.classList.toggle("on",x==b));draw()});
- const ser=[{n:"Fondo",c:COL[f.g]||"#1F6E43",v:A.fv}];if(A.bv)ser.push({n:"Benchmark",c:"#A9B4AF",v:A.bv});
+ const ser=[{n:"Fondo",c:"var(--brand)",v:A.fv}];if(A.bv)ser.push({n:"Benchmark",c:"var(--axis)",v:A.bv});
  barChart($("#fyears"),A.cats,ser,{h:230});
  if(A.bv)$("#fydif").innerHTML=`<table class="cmp ydif"><tbody><tr><td>Diferencia</td>${A.cats.map((c,i)=>{const x=A.bv[i]==null||A.fv[i]==null?null:A.fv[i]-A.bv[i];
   return`<td${x==null?"":x>=0?' class="best"':' class="bneg"'}><span class="small">${c}</span><br>${x==null?"–":(x>=0?"+":"")+N2(x*100,1)+" pp"}</td>`}).join("")}</tr></tbody></table>`};
@@ -548,12 +549,14 @@ def adaptar_a_web(html, fecha_datos):
     cambios = {
         '" · Archivo generado el "+D.generado+"."':
             '" · Web actualizada el "+D.generado+"."',
-        "Es un único archivo: guárdalo en tu ordenador o en una carpeta compartida y ábrelo con doble clic (Edge, Chrome…). "
-        "Funciona sin internet y no envía datos a ningún sitio. Cada mes llega una versión nueva en el correo de la Lista AAA: sustituye la anterior.":
-            "Esta es la versión web: se actualiza sola cada día laborable con el último valor liquidativo publicado de cada fondo. "
-            "No guarda ni envía datos tuyos; las selecciones del comparador solo se recuerdan en tu navegador. "
-            "El informe mensual oficial sigue llegando por correo el día 4.",
-        "<title>Lista AAA · Consulta de fondos</title>": "<title>Lista AAA · Consulta diaria de fondos</title>",
+        "<title>Lista AAA · Consulta de fondos · Caja Rural de Asturias</title>":
+            "<title>Lista AAA · Consulta diaria de fondos · Caja Rural de Asturias</title>",
+        "<h1>Lista AAA · Consulta de fondos</h1>": "<h1>Lista AAA · Consulta diaria de fondos</h1>",
+        # compatibilidad con las pestañas que solo tiene la web (Benchmark, Cartera, Simulador)
+        "function render(p){({inicio:": "function render(p){(({inicio:",
+        "glosario:()=>{}})[p]()}": "glosario:()=>{}})[p]||(()=>{}))()}",
+        "const SHAPES=": "const COL=GC;const SHAPES=",
+        '<button data-p="glosario">Glosario y notas</button>': '<button data-p="glosario">Glosario y metodología</button>',
     }
     for a, b in cambios.items():
         if a not in html:
@@ -584,7 +587,6 @@ def textos_cliente(html):
         html = html[:i] + NOTAS_CLIENTE + html[j + 2:]
     else:
         avisos.append("Textos para clientes: no encuentro la pestaña Notas.")
-    html = html.replace('<button data-p="notas">Notas</button>', '<button data-p="notas">Metodología</button>', 1)
     return html
 
 

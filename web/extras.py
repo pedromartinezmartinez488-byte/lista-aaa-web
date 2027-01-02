@@ -7,10 +7,11 @@ Todo se calcula en el navegador con los cierres de mes que ya lleva la página (
 """
 
 EXTRAS_CSS = r"""<style>
-.btnp{border:1px solid var(--mid);background:#fff;color:var(--dark);padding:6px 12px;border-radius:5px;cursor:pointer;font-size:12px;transition:background .15s}
-.btnp:hover{background:#EEF4F0}.btnp.prim{background:var(--dark);color:#fff;border-color:var(--dark)}.btnp.prim:hover{background:#2c5440}
+.btnp{border:1px solid var(--line);background:var(--card);color:var(--txt);padding:6px 12px;border-radius:6px;cursor:pointer;font:inherit;font-size:12px;transition:background .15s}
+.btnp:hover{border-color:var(--brand);background:var(--hover)}.btnp.prim{background:var(--brand);color:#fff;border-color:var(--brand)}.btnp.prim:hover{background:var(--brand-d)}
 .bar-acc{display:flex;justify-content:flex-end;gap:8px;margin:-4px 0 10px}
-#presbtn{margin-left:auto;align-self:center;border:1px solid var(--line);background:#fff;border-radius:5px;padding:5px 10px;font-size:12px;cursor:pointer;color:var(--dark)}
+#presbtn{margin-left:8px;align-self:center;border:1px solid var(--line);background:var(--card);border-radius:6px;padding:5px 10px;font:inherit;font-size:12px;cursor:pointer;color:var(--txt);white-space:nowrap}
+#presbtn:hover{border-color:var(--brand)}
 .print-head{display:none}
 .frm{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end}.frm label{display:flex;flex-direction:column;gap:3px;font-size:11px;color:var(--mut)}
 .frm input,.frm select{font-size:13px}
@@ -20,7 +21,7 @@ EXTRAS_CSS = r"""<style>
 .heat td{text-align:center;font-size:11px;min-width:46px}.heat td.l{text-align:left;max-width:220px;overflow:hidden;text-overflow:ellipsis}
 .warn{color:var(--neg);font-size:12px}
 /* modo presentación */
-body.pres header p,body.pres .tools input[type=search],body.pres p.small,body.pres .bar-acc{display:none}
+body.pres header.top p,body.pres .tools input[type=search],body.pres p.small,body.pres .bar-acc{display:none}
 body.pres main{max-width:none;padding:18px 30px;font-size:15px}body.pres .kpi b{font-size:24px}body.pres h2{font-size:28px}
 body.pres nav button{font-size:15px;padding:14px 16px}body.pres .card{padding:18px 22px}
 body.pres .cmp td,body.pres .cmp th{font-size:14px;padding:8px 10px}
@@ -81,7 +82,7 @@ document.addEventListener("click",e=>{if(e.target.closest("[data-print]"))window
 // ficha: botón y cabecera de impresión
 const _of=openFicha;
 openFicha=function(f){_of(f);if(!f)return;const b=$("#fbody");
- b.insertAdjacentHTML("afterbegin",`<div class="print-head"><b>Ficha del fondo</b><span class="small">Datos al ${fd(f.fecha||ultFecha)}</span></div><div class="bar-acc"><button class="btnp" data-print>Imprimir / guardar PDF</button></div>`)};
+ b.insertAdjacentHTML("afterbegin",`<div class="print-head"><b>Ficha del fondo</b><span class="small">Datos al ${fd(f.fecha||ultFecha)}</span></div>`)};
 // ---------- modo presentación
 const nav=document.querySelector("nav");
 nav.insertAdjacentHTML("beforeend",'<button id="presbtn" title="Pantalla completa con letra grande (Esc para salir)">⛶ Modo presentación</button>');
@@ -185,7 +186,7 @@ function calcCartera(){const out=$("#cout");const sel_=filas.map(([i,w])=>({f:by
   ${fstats.map(o=>`<tr><td class="l" style="white-space:normal">${esc(nameOf(o.x.f))}</td><td>${N2(o.w*100,0)} %</td><td class="${o.ra<0?"neg":""}">${P(o.ra)}</td><td>${P(o.vol)}</td><td>${sriB((FI[o.x.f.isin]||{}).sri)}</td><td class="${o.ct<0?"neg":""}">${N2(o.ct*100)} pp</td></tr>`).join("")}
  </tbody></table><p class="small">"Aporta": peso inicial × rentabilidad acumulada de cada fondo (aproximado si se rebalancea).</p></div></div>
  ${sel_.length>1?`<div class="card"><b>Correlación entre los fondos (rentabilidades mensuales)</b><table class="heat cmp" style="margin-top:6px"><thead><tr><th class="l"></th>${fstats.map((o,k)=>`<th title="${esc(nameOf(o.x.f))}">${k+1}</th>`).join("")}</tr></thead><tbody>
-  ${fstats.map((a,i)=>`<tr><td class="l" title="${esc(nameOf(a.x.f))}">${i+1}. ${esc(nameOf(a.x.f))}</td>${fstats.map((b,j)=>{const c=i==j?1:corr(a.rr,b.rr);return`<td style="${i==j?"background:#eee":heat(c)}">${c==null?"–":N2(c)}</td>`}).join("")}</tr>`).join("")}
+  ${fstats.map((a,i)=>`<tr><td class="l" title="${esc(nameOf(a.x.f))}">${i+1}. ${esc(nameOf(a.x.f))}</td>${fstats.map((b,j)=>{const c=i==j?1:corr(a.rr,b.rr);return`<td style="${i==j?"background:var(--grid)":heat(c)}">${c==null?"–":N2(c)}</td>`}).join("")}</tr>`).join("")}
  </tbody></table><p class="small">Cerca de 1: se mueven igual (diversifican poco). Cerca de 0 o negativo: diversifican más.</p></div>`:""}
  <p class="small">Cálculo con cierres de mes de cada fondo, en euros, sin comisiones de suscripción ni impuestos. ${reb?"Pesos constantes: se rebalancea cada mes.":"Sin rebalancear: cada fondo evoluciona libremente desde los pesos iniciales."}</p>`;
  lineChart($("#cchart"),labs,[{n:"Cartera",c:SC[0],v:vals}])}
@@ -198,15 +199,14 @@ pintarFilas();
 
 VISUAL_CSS = r"""<style>
 /* paleta y tipografía: cambiar aquí para adaptarlo a la guía de estilo del banco */
-:root{--neg:#A33A30;--gris:#7A8580;--sombra:0 1px 2px rgba(20,40,30,.06),0 2px 8px rgba(20,40,30,.05)}
-body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+/* la paleta y la tipografía vienen de la app (colores de Caja Rural, modo claro y oscuro) */
 td,.kpi b,.big,svg text{font-variant-numeric:tabular-nums}svg text{font-family:inherit}
-header{background:linear-gradient(100deg,#1F3B2D 0%,#28503C 100%)}header h1{letter-spacing:.2px;font-weight:600}
-.card,.kpi{box-shadow:var(--sombra);border-color:#E6EBE8}.kpi{transition:transform .15s,box-shadow .15s}
-.kpi:hover{transform:translateY(-1px);box-shadow:0 3px 12px rgba(20,40,30,.09)}
-nav{box-shadow:0 1px 4px rgba(0,0,0,.05)}nav button{transition:color .15s,border-color .2s}nav button:hover{color:var(--dark)}
-.bneg{color:var(--gris)}
-#qnav{margin-left:auto;align-self:center;min-width:280px;font-size:12px;padding:5px 9px}#qnav+#presbtn{margin-left:0}
+.kpi{transition:transform .15s}.kpi:hover{transform:translateY(-1px)}
+nav button{transition:color .15s,border-color .2s}
+.bneg{color:var(--mut)}
+nav{align-items:center}
+#qnav{margin-left:auto;align-self:center;min-width:240px;font-size:12px;padding:5px 9px}
+@media(max-width:900px){#qnav{min-width:180px}}
 /* gráficos: las líneas se dibujan de izquierda a derecha y las barras aparecen */
 svg path.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:dibuja .9s cubic-bezier(.4,0,.2,1) forwards}
 @keyframes dibuja{to{stroke-dashoffset:0}}
@@ -257,21 +257,17 @@ def anadir_extras(html, avisos):
     html = html.replace("</head>", EXTRAS_CSS + VISUAL_CSS + "</head>", 1)
     # frente al benchmark: verde cuando lo bate, gris (no rojo) cuando queda por detrás
     for a_, b_ in (("(x>=0?' class=\"best\"':' class=\"neg\"')", "(x>=0?' class=\"best\"':' class=\"bneg\"')"),
-                   ("(x>=0?' style=\"color:#006100\"':' class=\"neg\"')", "(x>=0?' style=\"color:#006100\"':' class=\"bneg\"')")):
+                   ("(x>=0?' style=\"color:var(--pos)\"':' class=\"neg\"')", "(x>=0?' style=\"color:var(--pos)\"':' class=\"bneg\"')")):
         if a_ in html:
             html = html.replace(a_, b_)
         else:
             avisos.append("Detalles visuales: no encuentro el color de la diferencia con el benchmark.")
-    # colores de grupo neutros: el rojo y el verde quedan solo para negativo / positivo
+    # (los colores de grupo son los de la app: paleta validada para daltonismo, en modo claro y oscuro)
     cambios = {
-        'const COL={"RENTA FIJA":"#2F6EBA","MIXTOS":"#8E44AD","GESTIÓN ALTERNATIVA":"#E67E22","RENTA VARIABLE":"#1F7A4D","TEMÁTICOS Y SECTORIALES":"#C0392B"};':
-            'const COL={"RENTA FIJA":"#2F6EBA","MIXTOS":"#7E5AA8","GESTIÓN ALTERNATIVA":"#B9852B","RENTA VARIABLE":"#1F7F8C","TEMÁTICOS Y SECTORIALES":"#5B6770"};',
         # el ranking se abre dentro de un grupo (comparar monetarios con temáticos no tiene sentido) y recuerda la elección
-        '$("#rm").onchange=renderRank;$("#rg").onchange=renderRank;renderRank();':
+        '$("#rm").onchange=renderRank;$("#rg").onchange=renderRank;':
             '$("#rg").value=store.get("rg",GROUPS[0]);$("#rm").onchange=renderRank;'
-            '$("#rg").onchange=()=>{store.set("rg",$("#rg").value);renderRank()};renderRank();',
-        'colors:xs.map(f=>COL[f.g]||"#2E8B57")}],{horizontal:true});':
-            'colors:xs.map(f=>k!="vol"&&f.r[k]<0?"#C98A84":COL[f.g]||"#2E8B57")}],{horizontal:true});',
+            '$("#rg").onchange=()=>{store.set("rg",$("#rg").value);renderRank()};',
         '<div class="card" id="rbody"></div>':
             '<div class="card" id="rbody"></div><p class="small">Para comparar con sentido, mejor entre fondos del mismo grupo: '
             'tienen riesgos y objetivos parecidos. Rentabilidades pasadas no garantizan rentabilidades futuras.</p>',
